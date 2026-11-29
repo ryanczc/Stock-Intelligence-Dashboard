@@ -1,6 +1,6 @@
 {
   "symbol": "FPS",
-  "asOf": "2026-11-22",
+  "asOf": "2026-11-29",
   "summary": "Forgent Power Solutions: US maker of electrical distribution gear (switchgear, transformers) for data centres and utilities. FY26 (Jun) revenue $1.42B, +89%; FY27 guide $2.4-2.6B (+76%); backlog $3.0B (+256%); capacity to ~$5.8B after 2027 expansion.",
   "base": {
     "growthHigh": 0.32,
@@ -51,6 +51,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "No material change. No new filings since the FY26 results; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

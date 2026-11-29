@@ -1,9 +1,9 @@
 {
   "symbol": "SE",
-  "asOf": "2026-11-22",
-  "summary": "Sea Ltd: Shopee (SE Asia + Brazil e-commerce), Monee (digital finance) and Garena (games). Revenue growing ~25-35%, profitable with margins expanding.",
+  "asOf": "2026-11-29",
+  "summary": "Sea Ltd: Shopee (SE Asia + Brazil e-commerce), Monee (digital finance) and Garena (games). Q3 2026 revenue $8.58B (+43%), net income $503M (+34%); Shopee GMV +23%, Monee loan book $12.6B (+60%). Operating margin ~7.7% with room to expand. New $1B buyback approved 9 Nov.",
   "base": {
-    "growthHigh": 0.18,
+    "growthHigh": 0.22,
     "targetMargin": 0.15,
     "marginConvergenceYear": 5,
     "salesToCapital": 2.2,
@@ -20,7 +20,7 @@
   "exitMetric": "pe",
   "exitMultiple": 25,
   "rationale": {
-    "growthHigh": "Shopee GMV and ads plus Monee lending growth; ~18% average as growth slows from today's pace.",
+    "growthHigh": "Q3 2026 revenue +43% (Shopee +41%, Monee +64%, Garena revenue +29%); assume ~22% a year over 5 years as growth slows from this pace.",
     "targetMargin": "MercadoLibre earns ~12-15% operating margin; Sea gets there as Shopee ads take-rate rises.",
     "exitMultiple": "25x: double-digit grower with e-commerce and fintech, in line with MercadoLibre-type names."
   },
@@ -37,13 +37,22 @@
       "Garena depends on one game"
     ],
     "watch": [
-      "Shopee adjusted EBITDA",
-      "Monee loan growth and NPLs",
-      "Free Fire bookings"
+      "Shopee adjusted EBITDA (Q3 $269M, +45%)",
+      "Monee NPLs (90+ days 1.3% vs 1.1% a year ago) as the loan book grows 60%",
+      "Garena bookings (Q3 +6%)"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Sea Limited reports third quarter 2026 results (10 Nov 2026)",
+      "url": "https://finviz.com/news/419799/sea-limited-reports-third-quarter-2026-results"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "Growth 18% → 22% after Q3 2026: revenue +43%, net income +34%, new $1B buyback. Target margin 15% and exit P/E 25x unchanged. Watch: Monee bad loans edged up to 1.3%."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

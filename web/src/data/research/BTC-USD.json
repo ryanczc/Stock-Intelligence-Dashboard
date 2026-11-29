@@ -1,0 +1,34 @@
+{
+  "symbol": "BTC-USD",
+  "asOf": "2026-11-29",
+  "summary": "Bitcoin: the largest crypto asset. Fell from ~$86k in early October 2026 to ~$59-65k in late November; corporate treasuries (e.g. Strategy) and ETFs are large holders.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Bitcoin is a scarce digital store of value whose price is driven by liquidity, ETF and treasury-company demand, and risk appetite. After a ~30% fall from October, sentiment is weak; there is no cash flow to anchor value, so size it as a speculative position.",
+    "bull": [
+      "Fixed supply; ETFs and companies hold a growing share",
+      "Washouts of leveraged buyers have historically preceded recoveries"
+    ],
+    "bear": [
+      "Treasury companies (MSTR) trading near or below NAV can't keep buying",
+      "Risk-off markets and thin liquidity amplify falls"
+    ],
+    "watch": [
+      "Price vs Strategy's $75k average cost",
+      "ETF flows",
+      "Fed rate path"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Strategy buys another 485 BTC as bitcoin tumbles (The Block, 16 Nov 2026)",
+      "url": "https://theblock.co/news/business/2026-11-16-this-dip-could-use-a-little-orange-michael-saylor-strategy-bitcoin-tumbles-440886"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

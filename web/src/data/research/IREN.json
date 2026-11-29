@@ -1,6 +1,6 @@
 {
   "symbol": "IREN",
-  "asOf": "2026-11-22",
+  "asOf": "2026-11-29",
   "summary": "Ex-bitcoin miner pivoting to AI cloud (GPU rental). Q1 FY27 revenue $228M, ~$1B operating ARR, $20B backlog, >$4B ARR target slipped to early 2027, ~$20B capex plan funded with debt. Very high growth but very capital-hungry and execution-risky. Note: even with these assumptions the DCF comes out well below the price, because the debt already taken on is large relative to today's revenue. The price is a bet on the ramp; use the bull case and the 5-year target to judge it.",
   "industry": "Computer Services",
   "base": {
@@ -49,16 +49,25 @@
     "watch": [
       "ARR vs >$4B target by Jan-Feb 2027",
       "Financing terms for the remaining capex",
-      "Quarterly GAAP losses narrowing"
+      "Quarterly GAAP losses narrowing",
+      "Neocloud sentiment: shares hit a 52-week low of $15.17 on 17 Nov before bouncing on Nvidia's results"
     ]
   },
   "sources": [
+    {
+      "title": "Why is IREN stock surging today (18 Nov 2026)",
+      "url": "https://finviz.com/news/424522/why-is-iren-stock-surging-today"
+    },
     {
       "title": "IREN Q1 FY27 coverage",
       "url": "https://finviz.com/news/418178/irens-ai-cloud-revenue-nearly-triples-but-a-wider-than-expected-loss-a-slipped-arr-target-and-a-financing-driven-capex-cut-set-the-tone"
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "No change to inputs. No new company news; the share price hit a 52-week low ($15.17, 17 Nov) on AI-infrastructure debt worries, then bounced after Nvidia's results. JPMorgan cut its target to $55 from $65 (9 Nov)."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

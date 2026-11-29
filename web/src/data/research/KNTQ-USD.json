@@ -1,0 +1,34 @@
+{
+  "symbol": "KNTQ-USD",
+  "asOf": "2026-11-29",
+  "summary": "Kinetiq (KNTQ): largest liquid-staking protocol on Hyperliquid, expanding into launching exchanges (Elysium mainnet 9 Nov 2026). Listed on KuCoin 27 Nov; token ~$0.20.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Kinetiq is a bet on Hyperliquid's ecosystem growing: staked HYPE and exchange-building infrastructure. Value depends on fees reaching token holders and on HYPE, which is ~40% off its peak.",
+    "bull": [
+      "Elysium mainnet live; >$300M volume in first weeks",
+      "Tesera pledged 30% of fees to weekly KNTQ buybacks"
+    ],
+    "bear": [
+      "Tied to HYPE price and Hyperliquid activity",
+      "Token unlocks and earlier airdrop selling"
+    ],
+    "watch": [
+      "Protocol fees and buybacks",
+      "HYPE price",
+      "Exchange launches on Kinetiq"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Kinetiq latest updates (CoinMarketCap, 28 Nov 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/kinetiq/latest-updates/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

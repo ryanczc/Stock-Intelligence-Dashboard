@@ -1,6 +1,6 @@
 {
   "symbol": "SOFI",
-  "asOf": "2026-11-22",
+  "asOf": "2026-11-29",
   "summary": "Digital bank (lending, deposits, Galileo tech platform). Q3 2026 revenue +44%, 17.1M members. FY26 guide: ~$840M net income; 2027 guide: ~$6.4B revenue and ~$1.28B net income (20% margin), adjusted EPS ~$0.90.",
   "base": {
     "roeCurrent": 0.12,
@@ -49,6 +49,10 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q3 2026 beat-and-raise and 2027 outlook already reflected; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

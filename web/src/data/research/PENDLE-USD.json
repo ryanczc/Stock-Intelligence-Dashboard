@@ -1,0 +1,35 @@
+{
+  "symbol": "PENDLE-USD",
+  "asOf": "2026-11-29",
+  "summary": "Pendle: DeFi protocol for trading fixed and variable yield (PT/YT tokens). Launched fixed-term USDe markets (Nov 2026) and tokenized-stock looping; ~$5M of buybacks in 2026 paid to sPENDLE stakers. Token ~$1.2, down ~38% in 30 days.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Pendle is the leading on-chain market for fixed yield. Revenue rises with DeFi yields and stablecoin activity; up to 80% of retained revenue funds buybacks. Value depends on DeFi activity recovering.",
+    "bull": [
+      "Market leader in on-chain fixed income",
+      "Buybacks ~4x token emissions",
+      "New markets: fixed-term USDe, tokenized stocks"
+    ],
+    "bear": [
+      "DeFi yields and TVL fall in crypto downturns",
+      "Heavy reliance on Ethena (USDe) markets"
+    ],
+    "watch": [
+      "TVL and protocol revenue",
+      "Buyback size vs emissions",
+      "Growth of new fixed-term markets"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pendle latest updates (CoinMarketCap, 27 Nov 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/pendle/latest-updates/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}
