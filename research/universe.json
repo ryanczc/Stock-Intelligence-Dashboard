@@ -14,6 +14,7 @@
     "MNT-USD",
     "MSTR",
     "NEAR-USD",
+    "PENDLE",
     "PENDLE-USD",
     "PRIME-USD",
     "PURR",
@@ -46,5 +47,5 @@
     "VST",
     "ZETA"
   ],
-  "updatedAt": "2026-12-02T07:12:26+00:00"
+  "updatedAt": "2026-12-02T17:32:53+00:00"
 }
