@@ -118,6 +118,7 @@ export default function Holdings() {
               <td className="sym"><b>Total</b></td>
               <td colSpan={5} className="num muted small">
                 Realised {money(totals.realizedSgd, "SGD", 0)} · Dividends {money(totals.dividendsSgd, "SGD", 0)}
+                {totals.unpriced.length > 0 && <> · P&amp;L leaves out {totals.unpriced.join(", ")} (no price yet)</>}
               </td>
               <td className="num"><b>{money(totals.valueSgd, undefined, 0)}</b></td>
               <td className={`num ${tone(totals.unrealizedSgd)}`}><b>{money(totals.unrealizedSgd, undefined, 0)}</b></td>

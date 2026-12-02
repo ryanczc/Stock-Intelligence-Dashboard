@@ -1,3 +1,14 @@
 {
-  "_note": "Pin a CoinGecko coin id when a ticker is ambiguous or Yahoo lists the wrong coin. Ids are the last part of the coin's CoinGecko URL, e.g. coingecko.com/en/coins/pendle -> pendle. Pinned symbols skip Yahoo."
+  "_note": "Pin a CoinGecko coin id when a ticker is ambiguous or Yahoo lists the wrong coin. Ids are the last part of the coin's CoinGecko URL, e.g. coingecko.com/en/coins/pendle -> pendle. Pinned symbols skip Yahoo.",
+  "S-USD": "sonic-3",
+  "SPX-USD": "spx6900",
+  "PRIME-USD": "echelon-prime",
+  "STX-USD": "blockstack",
+  "VIRTUAL-USD": "virtual-protocol",
+  "CPOOL-USD": "clearpool",
+  "CHEX-USD": "chex-token",
+  "AIOZ-USD": "aioz-network",
+  "TIA-USD": "celestia",
+  "MNT-USD": "mantle",
+  "PYTH-USD": "pyth-network"
 }

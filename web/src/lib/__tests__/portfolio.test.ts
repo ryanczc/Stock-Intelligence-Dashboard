@@ -57,3 +57,15 @@ describe("csv import", () => {
     expect(normaliseSymbol("C38U", undefined, "SGD")).toBe("C38U.SI");
   });
 });
+
+describe("totals with unpriced holdings", () => {
+  it("total P&L equals the sum of the rows when a holding has no price", () => {
+    const tx = (symbol: string, price: number) => ({ id: symbol, symbol, type: "buy" as const, trade_date: "2026-11-26", quantity: 10, price, currency: "USD", fx_to_sgd: 1.3, fees: 0, platform: "Crypto", note: null });
+    const md = { AAA: { price: 12, prevClose: 12, currency: "USD" } } as never;
+    const hs = computeHoldings([tx("AAA", 10), tx("BBB", 5)], md, { USD: 1.3, SGD: 1 } as never);
+    const t = totals(hs);
+    expect(t.unrealizedSgd).toBeCloseTo(hs.reduce((s, h) => s + h.unrealizedSgd, 0));
+    expect(t.unrealizedSgd).toBeCloseTo(26);
+    expect(t.unpriced).toEqual(["BBB"]);
+  });
+});
