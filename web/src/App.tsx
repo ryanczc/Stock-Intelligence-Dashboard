@@ -7,6 +7,7 @@ import Watchlist from "./pages/Watchlist";
 import StockPage from "./pages/StockPage";
 import Calendar from "./pages/Calendar";
 import Risk from "./pages/Risk";
+import Performance from "./pages/Performance";
 import Review from "./pages/Review";
 import Trades from "./pages/Trades";
 import Settings from "./pages/Settings";
@@ -28,6 +29,7 @@ export default function App() {
           <NavLink to="/watchlist">Watchlist</NavLink>
           <NavLink to="/calendar">Calendar</NavLink>
           <NavLink to="/risk">Risk</NavLink>
+          <NavLink to="/sharpe">Sharpe</NavLink>
           <NavLink to="/review">Review</NavLink>
           <NavLink to="/trades">Trades</NavLink>
           <NavLink to="/settings">Settings</NavLink>
@@ -53,6 +55,7 @@ export default function App() {
             <Route path="/s/:symbol" element={<StockPage />} />
             <Route path="/calendar" element={<Calendar />} />
             <Route path="/risk" element={<Risk />} />
+            <Route path="/sharpe" element={<Performance />} />
             <Route path="/review" element={<Review />} />
             <Route path="/trades" element={<Trades />} />
             <Route path="/settings" element={<Settings />} />

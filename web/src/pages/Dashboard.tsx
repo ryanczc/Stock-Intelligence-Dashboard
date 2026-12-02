@@ -1,4 +1,6 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import { Pie } from "../components/Pie";
 import { useApp } from "../data/AppContext";
 import { Kpi } from "../components/common";
 import { allocation } from "../lib/portfolio";
@@ -9,25 +11,20 @@ import { checkTripwire, describe, formatMetric, tripwiresOf } from "../lib/tripw
 
 const LABELS: Record<string, string> = { stock: "Stocks", bank: "Banks", insurer: "Insurers", reit: "REITs", etf: "ETFs", crypto: "Crypto", bond: "Bonds", cash: "Cash" };
 
-function Alloc({ title, rows }: { title: string; rows: { key: string; valueSgd: number; pct: number }[] }) {
-  return (
-    <div>
-      <h3>{title}</h3>
-      {rows.map((r) => (
-        <div className="alloc" key={r.key}>
-          <span>{LABELS[r.key] ?? r.key}</span>
-          <div className="bar"><div style={{ width: `${(r.pct * 100).toFixed(1)}%` }} /></div>
-          <span className="num small">{pct(r.pct, 0)}</span>
-        </div>
-      ))}
-    </div>
-  );
-}
+const GROUPS = { holding: "Holding", platform: "Platform", assetClass: "Asset type", sector: "Sector", currency: "Currency" } as const;
 
 export default function Dashboard() {
   const { data, holdings, totals, loadSample, store, mutate, valuation } = useApp();
   const d = data!;
+  const [group, setGroup] = useState<keyof typeof GROUPS>("holding");
   const open = holdings.filter((h) => h.qty > 0);
+  const sectorOf = (sym: string, cls: string) => (cls === "crypto" ? "Crypto" : cls === "cash" || cls === "bond" ? "Cash & bonds" : d.market[sym]?.sector ?? "Unknown");
+  const pieRows =
+    group === "holding"
+      ? open.map((h) => ({ key: h.symbol, label: h.symbol.replace(/-USD$/, ""), valueSgd: h.valueSgd }))
+      : group === "platform"
+        ? allocation(open.flatMap((h) => h.platforms.filter((p) => p.qty > 0)), (p) => p.platform)
+        : allocation(open, (h) => (group === "assetClass" ? LABELS[h.assetClass] ?? h.assetClass : group === "sector" ? sectorOf(h.symbol, h.assetClass) : h.currency));
   const symbols = [...new Set([...open.map((h) => h.symbol), ...d.watchlist])];
   const events = upcomingEvents(symbols, d.market, d.macro, d.customEvents, 45);
   const activity = activityFeed(symbols, d.market);
@@ -142,11 +139,17 @@ export default function Dashboard() {
           )}
         </div>
         <div className="card">
-          <Alloc title="By asset class" rows={allocation(open, (h) => h.assetClass)} />
-          <div style={{ height: 12 }} />
-          <Alloc title="By platform" rows={allocation(open.flatMap((h) => h.platforms.filter((p) => p.qty > 0)), (p) => p.platform)} />
-          <div style={{ height: 12 }} />
-          <Alloc title="By currency" rows={allocation(open, (h) => h.currency)} />
+          <div className="row between">
+            <h2>Portfolio %</h2>
+            <div className="seg small">
+              {(Object.keys(GROUPS) as (keyof typeof GROUPS)[]).map((g) => (
+                <button key={g} className={group === g ? "active" : ""} onClick={() => setGroup(g)}>{GROUPS[g]}</button>
+              ))}
+            </div>
+          </div>
+          <div style={{ marginTop: 10 }}>
+            <Pie title={`Portfolio by ${GROUPS[group].toLowerCase()}`} rows={pieRows} />
+          </div>
         </div>
       </div>
 

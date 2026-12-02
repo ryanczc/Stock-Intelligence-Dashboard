@@ -158,3 +158,26 @@ button.card.kpi { cursor: pointer; font: inherit; color: inherit; border: 1px so
 button.card.kpi.selected { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
 table.corr td, table.corr th { padding: 4px 6px; min-width: 44px; }
 .alloc span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Allocation donut. Categorical colours in fixed order, checked for colour-blind separation in both themes. */
+:root {
+  --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05;
+  --series-5: #e24d8b; --series-6: #0aac23; --series-7: #9887ef; --series-other: #5b6b7b;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600;
+    --series-5: #ee7fac; --series-6: #008a17; --series-7: #6a4ce2; --series-other: #9aa6b2;
+  }
+}
+.pie { display: grid; grid-template-columns: minmax(150px, 200px) 1fr; gap: 16px; align-items: center; }
+.pie svg { width: 100%; height: auto; }
+.pie svg path { cursor: pointer; transition: opacity .12s; }
+.pie-big { fill: var(--text); font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.pie-small { fill: var(--muted); font-size: 11px; }
+.pie-legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; min-width: 0; }
+.pie-legend li { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto 52px; gap: 8px; align-items: center; padding: 3px 6px; border-radius: 6px; }
+.pie-legend li.on { background: var(--panel-2); }
+.pie-legend i { width: 12px; height: 12px; border-radius: 3px; }
+.pie-legend .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 560px) { .pie { grid-template-columns: 1fr; } .pie svg { max-width: 220px; margin: 0 auto; } }
