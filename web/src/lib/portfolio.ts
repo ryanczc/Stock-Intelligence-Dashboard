@@ -147,12 +147,16 @@ export function computeHoldings(
 export function totals(hs: Holding[]) {
   const open = hs.filter((h) => h.qty > 0);
   const valueSgd = open.reduce((s, h) => s + h.valueSgd, 0);
-  const costSgd = open.reduce((s, h) => s + h.costSgd, 0);
+  // Holdings with no price yet are left out of cost and P&L, the same way their rows show "no price yet",
+  // so the total P&L always equals the sum of the rows.
+  const priced = open.filter((h) => h.price != null);
+  const costSgd = priced.reduce((s, h) => s + h.costSgd, 0);
   const dayChangeSgd = open.reduce((s, h) => s + h.dayChangeSgd, 0);
   return {
     valueSgd,
     costSgd,
-    unrealizedSgd: valueSgd - costSgd,
+    unrealizedSgd: priced.reduce((s, h) => s + h.unrealizedSgd, 0),
+    unpriced: open.filter((h) => h.price == null).map((h) => h.symbol),
     realizedSgd: hs.reduce((s, h) => s + h.realizedSgd, 0),
     dividendsSgd: hs.reduce((s, h) => s + h.dividendsSgd, 0),
     dayChangeSgd,
