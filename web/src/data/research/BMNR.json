@@ -1,19 +1,36 @@
 {
   "symbol": "BMNR",
-  "asOf": "2026-11-22",
-  "summary": "BitMine is an ether treasury company: value is mostly its ETH (plus cash) minus liabilities. A revenue DCF doesn't capture this. Value it as ETH holdings x ETH price plus cash, divided by shares; then compare to the share price (mNAV).",
+  "asOf": "2026-11-29",
+  "summary": "BitMine is an ether treasury company: 6.08M ETH (~5.0% of supply) plus $448M cash and other stakes, $11.8B total at $1,823/ETH (15 Nov 2026). 5.2M ETH is staked (MAVAN), earning ~$245M a year. Value it as ETH holdings x ETH price plus cash, divided by shares, and compare to the share price (mNAV).",
   "noDcf": true,
   "thesis": {
-    "text": "BitMine is an ether treasury company: value is mostly its ETH (plus cash) minus liabilities. A revenue DCF doesn't capture this. Value it as ETH holdings x ETH price plus cash, divided by shares; then compare to the share price (mNAV).",
-    "bull": [],
-    "bear": [],
+    "text": "BMNR is a leveraged bet on ether with a staking income stream. Near its 5% supply goal, future value depends mostly on the ETH price and on whether the stock keeps a premium to its holdings.",
+    "bull": [
+      "~5% of all ETH; staking yields ~$245M a year (~2.6%)",
+      "ETH recovery from ~$1,800 lifts NAV directly"
+    ],
+    "bear": [
+      "ETH down sharply; holdings value falls one-for-one",
+      "Close to the 5% goal, so less room for accretive buying",
+      "Preferred stock (BMNP) ranks ahead of common shareholders"
+    ],
     "watch": [
       "Holdings per share vs share price (mNAV)",
+      "Staking revenue and yield",
       "Debt and preferred stock issued"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "BitMine announces ETH holdings reach 6.08 million tokens (16 Nov 2026)",
+      "url": "https://finviz.com/news/423162/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-118-billion"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "Thesis update (no DCF). Holdings 6.08M ETH (4.97% of supply) and $11.8B total at $1,823/ETH; 86% of ETH staked earning ~$245M a year. ETH weakness is the main driver."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

@@ -1,0 +1,33 @@
+{
+  "symbol": "PURR-USD",
+  "asOf": "2026-11-29",
+  "summary": "PURR token: Hyperliquid's meme/community token (not the official HYPE token); trading fees are burned. ~$0.074, down ~22% in 30 days. Note: this is different from Hyperliquid Strategies, the Nasdaq-listed stock also ticker PURR.",
+  "noDcf": true,
+  "thesis": {
+    "text": "PURR is a meme token with no formal utility; its price follows Hyperliquid sentiment and HYPE, which is ~40% off its peak. Purely speculative.",
+    "bull": [
+      "Fee burns reduce supply",
+      "Benefits if Hyperliquid activity rebounds"
+    ],
+    "bear": [
+      "No cash flows or formal utility",
+      "HYPE down ~40% from peak"
+    ],
+    "watch": [
+      "HYPE price",
+      "Hyperliquid volumes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Purr latest updates (CoinMarketCap, 22 Nov 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/purr/latest-updates/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

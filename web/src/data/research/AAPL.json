@@ -1,6 +1,6 @@
 {
   "symbol": "AAPL",
-  "asOf": "2026-11-22",
+  "asOf": "2026-11-29",
   "summary": "Mature consumer hardware plus a high-margin services business; huge buybacks.",
   "base": {
     "growthHigh": 0.06,
@@ -36,6 +36,10 @@
   },
   "sources": [],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q4 FY26 record quarter (early Nov) was in line with the existing case; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

@@ -1,0 +1,39 @@
+{
+  "symbol": "SYRUP-USD",
+  "asOf": "2026-11-29",
+  "summary": "Maple Finance (SYRUP): on-chain lender to institutions (syrupUSDC). Q3 2026 revenue $4.4M (+5%), AUM $4.7B (+18%), but loans fell 9% QoQ. Co-founder/chair Joe Flanagan and COO Ryan O'Shea are leaving (Nov 2026). Token ~$0.07, down ~60% in 30 days.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Maple grows by lending stablecoins against crypto collateral to institutions and buys back SYRUP with revenue. The November leadership split and a question over BTC collateral figures add governance risk on top of the crypto downturn.",
+    "bull": [
+      "Buybacks doubled in Sep 2026 (~1.37M SYRUP)",
+      "Target $10-15B AUM by end-2027"
+    ],
+    "bear": [
+      "Co-founder exit over strategy differences (12 Nov 2026)",
+      "Bitquery counted ~400 fewer BTC in collateral wallets than Maple reported (unexplained)",
+      "Loan book shrinking; token -62% YTD"
+    ],
+    "watch": [
+      "Explanation of the collateral gap",
+      "New chair and COO",
+      "AUM and loan book growth"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Maple Finance co-founder and COO exit (Cointelegraph, 12 Nov 2026)",
+      "url": "https://cointelegraph.com/news/maple-finance-strategy-rift-co-founder-coo-exit"
+    },
+    {
+      "title": "Maple Finance latest updates (CoinMarketCap, 28 Nov 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/maple-finance/latest-updates/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

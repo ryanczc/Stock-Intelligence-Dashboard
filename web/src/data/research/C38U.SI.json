@@ -1,0 +1,56 @@
+{
+  "symbol": "C38U.SI",
+  "asOf": "2026-11-29",
+  "summary": "CapitaLand Integrated Commercial Trust: Singapore's largest REIT (malls and offices). 1H 2026 DPU 6.02 cents (+7.1%), occupancy 95.6%, rent reversions +4% retail and +6.5% office, gearing 37.4%, cost of debt 2.9%. Bought Paragon (S$3.9B) in July; selling Asia Square Tower 2.",
+  "base": {
+    "growthHigh": 0.03,
+    "stableGrowth": 0.02
+  },
+  "bear": {
+    "growthHigh": 0.01
+  },
+  "bull": {
+    "growthHigh": 0.045
+  },
+  "exitMetric": "pffo",
+  "exitMultiple": 19,
+  "rationale": {
+    "growthHigh": "1H 2026 DPU +7.1% helped by Paragon and lower rates, but units grew 5.8%; ~3% a year is realistic for prime Singapore retail/office.",
+    "stableGrowth": "Around long-run Singapore inflation.",
+    "exitMultiple": "19x distributable income (~5.3% yield) vs ~21x today (4.8% yield at S$2.51)."
+  },
+  "thesis": {
+    "text": "CICT is a steady, low-growth income stock: prime Singapore malls and offices with rising rents and cheap, mostly fixed-rate debt. Returns come mainly from a ~5% yield plus low single-digit DPU growth.",
+    "bull": [
+      "Rent reversions positive in both retail (+4%) and office (+6.5%)",
+      "Cost of debt 2.9%, 78% fixed; A3/A- ratings",
+      "Paragon acquisition adds prime Orchard Road income"
+    ],
+    "bear": [
+      "Units issued for Paragon dilute per-unit growth (units +5.8%)",
+      "Higher Singapore interest rates would raise funding costs and cap valuations",
+      "Office demand softness (office occupancy 94.4%)"
+    ],
+    "watch": [
+      "DPU growth each half-year",
+      "Use of Asia Square Tower 2 sale proceeds (~S$2.45B)",
+      "Aggregate leverage and cost of debt"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CICT raises 1H 2026 DPU by 7.1% to 6.02 cents (Beansprout, 12 Aug 2026)",
+      "url": "https://growbeansprout.com/cict-1h26-profit-dividend"
+    },
+    {
+      "title": "CICT delivers 7.1% growth in 1H 2026 DPU (CapitaLand)",
+      "url": "https://www.capitaland.com/en/about-capitaland/newsroom/news-releases/international/2026/august/cict-delivers-7-1--growth-in-1h-2026-distribution-per-unit-to-6-.html"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}

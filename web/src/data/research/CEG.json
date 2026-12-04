@@ -1,7 +1,7 @@
 {
   "symbol": "CEG",
-  "asOf": "2026-11-22",
-  "summary": "Largest US nuclear fleet, plus Calpine gas fleet (acquired 2026). Long-term nuclear PPAs with hyperscalers (Microsoft, Meta) give visible, inflation-linked earnings growth.",
+  "asOf": "2026-11-29",
+  "summary": "Largest US nuclear fleet, plus Calpine gas fleet (acquired 2026). Long-term nuclear PPAs with hyperscalers (Microsoft, Meta, and since Oct 2026 Google: ~3.6 GW incl. a 20-year PPA for 890 MW of new nuclear capacity) give visible, inflation-linked earnings growth. Q3 2026 beat; 2026 EPS guide raised to $12.50-12.80.",
   "base": {
     "growthHigh": 0.09,
     "targetMargin": 0.22,
@@ -28,6 +28,7 @@
   "thesis": {
     "text": "Constellation is the largest US owner of nuclear plants, now also a major gas generator after buying Calpine. Long-term contracts with Microsoft and Meta show hyperscalers will pay a premium for carbon-free 24/7 power.",
     "bull": [
+      "Google deal (Oct 2026): 20-year PPA for 890 MW of new nuclear plus 15-year supply of 2.7 GW from existing PJM plants; >$4.3B uprate investment",
       "Scarce carbon-free baseload; 20-year PPAs at premium prices",
       "Calpine adds gas flexibility and Texas exposure",
       "Nuclear tax credit gives a price floor"
@@ -43,8 +44,21 @@
       "Nuclear uprate and restart timelines (Crane)"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Constellation reports third quarter 2026 results",
+      "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"
+    },
+    {
+      "title": "Constellation shares up on 3.6 GW power deals with Google (RTTNews, 6 Oct 2026)",
+      "url": "https://www.rttnews.com/3696896/constellation-energy-shares-up-on-3-60-gw-power-deals-with-google-on-pjm-grid.aspx"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "No change to inputs. Added the Oct 2026 Google power deals (~3.6 GW) and raised 2026 EPS guide ($12.50-12.80) to the thesis; growth 9%, target margin 22%, exit 20x unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

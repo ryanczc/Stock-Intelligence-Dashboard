@@ -1,6 +1,6 @@
 {
   "symbol": "VST",
-  "asOf": "2026-11-22",
+  "asOf": "2026-11-29",
   "summary": "Largest US competitive power producer (gas + nuclear) with retail arm; benefits from data-centre power demand and nuclear PPAs; strong buybacks.",
   "base": {
     "growthHigh": 0.07,
@@ -45,6 +45,10 @@
   },
   "sources": [],
   "changes": [
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q3 2026 results (6 Nov) already reflected; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."
