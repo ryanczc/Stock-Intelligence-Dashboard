@@ -1,6 +1,6 @@
 {
   "symbol": "IREN",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-06",
   "summary": "Ex-bitcoin miner pivoting to AI cloud (GPU rental). Q1 FY27 revenue $228M, ~$1B operating ARR, $20B backlog, >$4B ARR target slipped to early 2027, ~$20B capex plan funded with debt. Very high growth but very capital-hungry and execution-risky. Note: even with these assumptions the DCF comes out well below the price, because the debt already taken on is large relative to today's revenue. The price is a bet on the ramp; use the bull case and the 5-year target to judge it.",
   "industry": "Computer Services",
   "base": {
@@ -47,18 +47,35 @@
       "Still loss-making on a GAAP basis"
     ],
     "watch": [
-      "ARR vs >$4B target by Jan-Feb 2027",
-      "Financing terms for the remaining capex",
-      "Quarterly GAAP losses narrowing"
+      "ARR vs the >$4B target (end-Jan, maybe end-Feb 2027)",
+      "Funding of the remaining ~$6B of uncommitted capex",
+      "Customer concentration (Microsoft) and AI-lab spending",
+      "Q2 FY27 results ~3 Feb 2027"
     ]
   },
   "sources": [
+    {
+      "title": "IREN plunged 10% as OpenAI's revenue report hits AI cloud stocks (24/7 Wall St, 4 Dec 2026)",
+      "url": "https://247wallst.com/investing/2026/12/04/iren-just-plunged-10-as-openais-revenue-report-hits-ai-cloud-stocks-heres-what-it-means-for-a-66-year-old-with-100000-in-iren/"
+    },
+    {
+      "title": "Why is IREN stock surging today (18 Nov 2026)",
+      "url": "https://finviz.com/news/424522/why-is-iren-stock-surging-today"
+    },
     {
       "title": "IREN Q1 FY27 coverage",
       "url": "https://finviz.com/news/418178/irens-ai-cloud-revenue-nearly-triples-but-a-wider-than-expected-loss-a-slipped-arr-target-and-a-financing-driven-capex-cut-set-the-tone"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No change to inputs. Shares fell ~10% to ~$14.70 on 4 Dec after a report that OpenAI's annualised revenue ($50B at end-November) is behind its own target, which raised doubts about AI-cloud demand. No new IREN contracts or financing; the >$4B ARR target could slip from end-January to end-February 2027."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No change to inputs. No new company news; the share price hit a 52-week low ($15.17, 17 Nov) on AI-infrastructure debt worries, then bounced after Nvidia's results. JPMorgan cut its target to $55 from $65 (9 Nov)."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

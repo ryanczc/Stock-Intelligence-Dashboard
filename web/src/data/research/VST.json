@@ -1,6 +1,6 @@
 {
   "symbol": "VST",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-06",
   "summary": "Largest US competitive power producer (gas + nuclear) with retail arm; benefits from data-centre power demand and nuclear PPAs; strong buybacks.",
   "base": {
     "growthHigh": 0.07,
@@ -43,8 +43,25 @@
       "PJM capacity auction results"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "BMO Capital Markets lowers expectations for Vistra (MarketBeat, 4 Dec 2026)",
+      "url": "https://marketbeat.com/instant-alerts/analyst-bmo-capital-markets-has-lowered-expectations-for-vistra-nyse-vst-stock-price-2026-12-04"
+    },
+    {
+      "title": "What would a Texas data center slowdown do to Vistra stock? (Trefis, 4 Dec 2026)",
+      "url": "https://trefis.com/stock/vst/articles/631386/what-would-a-texas-data-center-slowdown-do-to-vistra-stock/2026-12-04"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. BMO lowered its price target (4 Dec) and the market is debating a slowdown in Texas data-centre demand; no change in Vistra's guidance. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q3 2026 results (6 Nov) already reflected; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

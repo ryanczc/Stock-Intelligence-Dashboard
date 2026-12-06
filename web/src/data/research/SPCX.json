@@ -1,0 +1,73 @@
+{
+  "symbol": "SPCX",
+  "asOf": "2026-12-06",
+  "summary": "SpaceX (listed June 2026 at $135; ~$138 on 2 Dec): rockets, Starlink and an AI segment (xAI). Q3 2026 revenue $14.6B (+161%): AI $7.6B, Starlink $5.2B (45% operating margin), rockets $1.8B. Group operating margin ~19%. Capex is enormous ($83-88B for 2026, 84% on AI), so free cash flow is about -$35B over nine months; $89.9B cash vs $38.8B debt. Q1 2027 revenue guide $33-37B.",
+  "base": {
+    "growthHigh": 0.5,
+    "targetMargin": 0.25,
+    "marginConvergenceYear": 5,
+    "salesToCapital": 0.8,
+    "waccInitial": 0.1,
+    "failureProbability": 0.03
+  },
+  "bear": {
+    "growthHigh": 0.3,
+    "targetMargin": 0.17
+  },
+  "bull": {
+    "growthHigh": 0.65,
+    "targetMargin": 0.3
+  },
+  "exitMetric": "pe",
+  "exitMultiple": 30,
+  "rationale": {
+    "growthHigh": "TTM revenue ~$32B, Q3 2026 $14.6B (+161%) and Q1 2027 guide $33-37B a quarter; ~50% a year over 5 years allows for a sharp slowdown after 2027.",
+    "targetMargin": "Q3 2026 operating margin ~19% (Starlink 45%, AI ~6%, rockets ~0%); 25% assumes AI margins improve but stay below Starlink's.",
+    "marginConvergenceYear": "AI depreciation weighs for several years.",
+    "salesToCapital": "Very capital-heavy: 2026 capex $83-88B vs ~$40-50B of revenue; 0.8 is generous to today's spending.",
+    "waccInitial": "Above-average risk: young listing, heavy capex, bonds yielding over 8%.",
+    "failureProbability": "Low but not zero given the leverage to AI demand.",
+    "exitMultiple": "30x year-5 earnings: still fast-growing in year 5, in line with large AI-infrastructure names."
+  },
+  "thesis": {
+    "text": "SpaceX is three businesses: a profitable Starlink monopoly, a launch business funding Starship, and a fast-growing but very capital-hungry AI business. The valuation (~$1.9T) depends on the AI segment earning a real return on hundreds of billions of capex.",
+    "bull": [
+      "Starlink: +69% revenue, 45% operating margin",
+      "AI revenue +830% y/y; Q1 2027 revenue guide $33-37B (a quarter)",
+      "Starship now orbital; weekly flights targeted for 1H 2027",
+      "$89.9B cash"
+    ],
+    "bear": [
+      "Capex $83-88B in 2026 and rising; free cash flow deeply negative",
+      "Sold $32B of bonds above 8% to buy AI chips (Nov 2026)",
+      "Lock-up expiry 8 Dec 2026: up to ~798M shares can be sold; more releases through June 2027 (Musk's 6.4B)",
+      "Fell back below the $135 IPO price in November"
+    ],
+    "watch": [
+      "Lock-up selling after 8 Dec",
+      "Q4 results: AI revenue vs capex",
+      "Starship Flight 15",
+      "Tesla merger talk"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SpaceX Q3 2026 earnings: AI now out-earns Starlink and rockets combined (SpaceCAPEX)",
+      "url": "https://www.spacecapex.com/en/analysis/spacex-q3-2026-results-ai-overtakes-starlink"
+    },
+    {
+      "title": "SpaceX lock-up expiration 8 Dec 2026: up to 797.6M shares (Edgrapi)",
+      "url": "https://edgrapi.com/blog/spacex-lockup-expiration"
+    },
+    {
+      "title": "Space Exploration Technologies (SPCX) overview (StockAnalysis)",
+      "url": "https://stockanalysis.com/stocks/spcx/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}

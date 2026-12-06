@@ -1,0 +1,40 @@
+{
+  "symbol": "SUI-USD",
+  "asOf": "2026-12-06",
+  "summary": "Sui: high-speed layer-1 using the Move language. Building Bitcoin-collateral lending (Hashi, >1,000 BTC deposited in its first week, Nov 2026) and quantum-resistant signatures (testnet, mainnet target Q1 2027). ~$0.53 on 5 Dec after a ~15% one-day fall; monthly unlocks continue.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Sui is one of the more-used newer layer-1s, but the token has fallen hard and monthly unlocks add supply. Upside needs DeFi and Bitcoin-collateral activity to grow.",
+    "bull": [
+      "Hashi Bitcoin collateral live (Nov 2026)",
+      "Early mover on quantum-safe signatures",
+      "Strong developer activity"
+    ],
+    "bear": [
+      "Monthly token unlocks (~14M SUI)",
+      "~$0.53, a fraction of its highs",
+      "Crowded layer-1 competition"
+    ],
+    "watch": [
+      "Hashi deposits",
+      "Unlock schedule",
+      "Quantum-safe upgrade on mainnet (Q1 2027 target)"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sui latest updates (CoinMarketCap, 5 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/sui/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "symbol": "NOW",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-06",
   "summary": "Category leader in IT/enterprise workflow; Q3 2026 subscription revenue +21%, FY26 guide +22.5%, AI ACV target raised to $1.7B. Growth slowly decelerates; GAAP margin rises as stock-based pay shrinks relative to revenue.",
   "base": {
     "growthHigh": 0.18,
@@ -47,11 +47,23 @@
   },
   "sources": [
     {
+      "title": "The Close, Friday 4 Dec 2026 (10-year yield 5.01%, Fed hike priced for 9 Dec)",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"
+    },
+    {
       "title": "ServiceNow Q3 2026 results",
       "url": "https://finviz.com/news/410638/servicenow-reports-third-quarter-2026-financial-results"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. No new company news found this week. Market backdrop: US 10-year yield ~5.0% and a Fed rate hike priced for 9 Dec; Nasdaq -2.4% on 4 Dec. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. No new company news since the Q3 results; growth 18%, target margin 28% and exit P/E 35x unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

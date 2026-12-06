@@ -1,0 +1,38 @@
+{
+  "symbol": "VIRTUAL-USD",
+  "asOf": "2026-12-06",
+  "summary": "Virtuals Protocol: platform for launching and trading tokenized AI agents (on Base and Solana). ~$0.24-0.26 on 5 Dec; market value down more than half over the past year as on-chain AI-agent activity fell. Recent news is minor (exchange relisting, a planned agent marketplace).",
+  "noDcf": true,
+  "thesis": {
+    "text": "VIRTUAL is a bet that tokenized AI agents become a real market. Activity and the price have both fallen sharply, and even crypto funds (DWF Labs) now call the sector overhyped.",
+    "bull": [
+      "Leading platform for AI-agent tokens",
+      "New products (Eastworlds robotics, agent marketplace) planned"
+    ],
+    "bear": [
+      "Agent-payment activity falling",
+      "Market value down >50% in a year",
+      "Highly speculative"
+    ],
+    "watch": [
+      "Agent launches and trading volume",
+      "Fees and any buyback"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Virtuals Protocol latest updates (CoinMarketCap, 5 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/virtual-protocol/latest-updates/"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

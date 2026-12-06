@@ -1,0 +1,64 @@
+{
+  "symbol": "GOOGL",
+  "asOf": "2026-12-06",
+  "summary": "Alphabet: Search, YouTube and Google Cloud. Q3 2026 revenue $127.6B (+25%); Google Cloud $30.7B (+103%). Capex guide raised to $195-205B for 2026 and over $300B for 2027, which pushed free cash flow negative in Q3. Owns ~13% of Anthropic and ~7% of SpaceX.",
+  "base": {
+    "growthHigh": 0.15,
+    "targetMargin": 0.32,
+    "marginConvergenceYear": 5,
+    "salesToCapital": 1.0,
+    "failureProbability": 0
+  },
+  "bear": {
+    "growthHigh": 0.09,
+    "targetMargin": 0.26
+  },
+  "bull": {
+    "growthHigh": 0.2,
+    "targetMargin": 0.36
+  },
+  "exitMetric": "pe",
+  "exitMultiple": 24,
+  "rationale": {
+    "growthHigh": "Q3 2026 revenue +25% with Cloud +103%; 15% a year over 5 years as the base grows past $500B.",
+    "targetMargin": "Holds roughly today's low-30s operating margin as AI depreciation offsets Cloud scale.",
+    "marginConvergenceYear": "Gradual.",
+    "salesToCapital": "Capex $195-205B in 2026 and >$300B in 2027 makes growth far more capital-heavy than in the past.",
+    "failureProbability": "Very large, profitable, net cash.",
+    "exitMultiple": "24x year-5 earnings: mega-cap quality, low-teens growth by then."
+  },
+  "thesis": {
+    "text": "Alphabet is spending heavily to win AI: Cloud doubled and Gemini has 1B users, but capex above $300B in 2027 means returns on that spending decide the stock. Search is holding up so far.",
+    "bull": [
+      "Google Cloud +103% to $30.7B in Q3 2026",
+      "Gemini app 1B users; API tokens ~4x y/y",
+      "Stakes in Anthropic (~13%) and SpaceX (~7%) are now listed and worth hundreds of billions"
+    ],
+    "bear": [
+      "2027 capex over $300B; free cash flow negative in Q3 2026",
+      "AI chat could erode Search ad pricing",
+      "Missed revenue expectations in Q3 (shares fell after hours)"
+    ],
+    "watch": [
+      "Cloud growth and margin",
+      "Search revenue growth",
+      "2027 capex and depreciation"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Alphabet posts $127.6B Q3 with Google Cloud up 103% as 2027 capex set to top $300B (AI Weekly)",
+      "url": "https://aiweekly.co/alerts/alphabet-posts-1276b-q3-with-google-cloud-up-103-to-307b-as-2027-capex-set-to"
+    },
+    {
+      "title": "Alphabet Q3 2026 results: search and cloud grow, free cash flow is negative (Neoteo)",
+      "url": "https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}

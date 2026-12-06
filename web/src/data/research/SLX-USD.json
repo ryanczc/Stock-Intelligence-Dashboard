@@ -1,0 +1,39 @@
+{
+  "symbol": "SLX-USD",
+  "asOf": "2026-12-06",
+  "summary": "Solstice (SLX): Solana DeFi protocol for yield products (dollar-linked and yield-bearing). 1B fixed supply; staking SLX (stSLX) gives early vault access and governance. ~$0.03 in late Nov. No fee-share or buyback disclosed.",
+  "noDcf": true,
+  "thesis": {
+    "text": "SLX is a small Solana DeFi token. Without fee sharing, its value depends on the protocol growing and future governance choices.",
+    "bull": [
+      "Fixed 1B supply",
+      "Staking perks (stSLX)"
+    ],
+    "bear": [
+      "No fee share or buyback",
+      "Vesting unlocks",
+      "Small and illiquid"
+    ],
+    "watch": [
+      "Protocol deposits (TVL)",
+      "Any fee switch",
+      "Unlock schedule"
+    ]
+  },
+  "sources": [
+    {
+      "title": "What is Solstice (SLX)? (CoinMarketCap)",
+      "url": "https://coinmarketcap.com/cmc-ai/solstice/what-is/"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

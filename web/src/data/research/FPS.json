@@ -1,6 +1,6 @@
 {
   "symbol": "FPS",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-06",
   "summary": "Forgent Power Solutions: US maker of electrical distribution gear (switchgear, transformers) for data centres and utilities. FY26 (Jun) revenue $1.42B, +89%; FY27 guide $2.4-2.6B (+76%); backlog $3.0B (+256%); capacity to ~$5.8B after 2027 expansion.",
   "base": {
     "growthHigh": 0.32,
@@ -46,11 +46,23 @@
   },
   "sources": [
     {
+      "title": "Forgent Power (FPS) suddenly surged double digits (Yahoo Finance, 1 Dec 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/forgent-power-fps-suddenly-surged-015411914.html"
+    },
+    {
       "title": "Forgent FY2026 results",
       "url": "https://finviz.com/news/391939/forgent-reports-record-fourth-quarter-and-full-year-2026-results-exceeds-high-end-of-guidance-and-enters-fiscal-2027-with-all-time-high-backlog"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. Shares rebounded ~12% to $23.16 on 1 Dec after a November low; fiscal Q1 2027 revenue +69% to $478.6M and net income $55M already reflected. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. No new filings since the FY26 results; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

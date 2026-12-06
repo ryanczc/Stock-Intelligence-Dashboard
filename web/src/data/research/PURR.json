@@ -1,0 +1,41 @@
+{
+  "symbol": "PURR",
+  "asOf": "2026-12-06",
+  "summary": "Hyperliquid Strategies (the Nasdaq-listed STOCK, not the PURR token): the largest HYPE treasury company. ~38.5M HYPE after buying 9.1M at ~$86 in the Sep quarter; $255M cash, no debt; NAV $3.4B at end-September. ~$17M of buybacks below NAV. Applying to run its own futures broker (FCM) for Hyperliquid's US users. With HYPE at ~$57-62 (5 Dec) the HYPE is worth ~$2.3B.",
+  "noDcf": true,
+  "thesis": {
+    "text": "PURR is a concentrated bet on HYPE, run with no debt and a willingness to buy back stock below NAV. HYPE has fallen ~35% from where PURR bought most recently, so NAV per share is well below September's level.",
+    "bull": [
+      "38.5M HYPE, no debt, $255M cash",
+      "Buys back stock when it trades below NAV",
+      "FCM licence could add a real business in 3-6 months"
+    ],
+    "bear": [
+      "HYPE ~$60 vs ~$86 average on the latest purchases",
+      "$172M deferred tax liability if tokens are sold",
+      "Equity raised via an equity line adds dilution and fair-value charges"
+    ],
+    "watch": [
+      "HYPE price",
+      "NAV per share vs share price",
+      "FCM approval",
+      "Further buybacks or issuance"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hyperliquid Strategies Q1 FY2027 earnings call highlights (GuruFocus, Nov 2026)",
+      "url": "https://www.gurufocus.com/news/9203174/hyperliquid-strategies-inc-purr-q1-2027-earnings-call-highlights-hype-treasury-triples-to-385-million-tokens-as-nav-surges-82-to-34-billion"
+    },
+    {
+      "title": "HYPE news summary, 5 Dec 2026 (OKX Orbit)",
+      "url": "https://www.okx.com/en-us/orbit/insight/94575414478336"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "symbol": "D05.SI",
-  "asOf": "2026-11-22",
-  "summary": "DBS: Singapore's largest bank, high ROE, generous dividends; earnings ease as interest rates fall.",
+  "asOf": "2026-12-06",
+  "summary": "DBS: Singapore's largest bank. 3Q26 net profit S$2.81B (-5%, missed on weak trading income) but 9M26 ROE 17.0% and management says net interest income has passed its trough. Quarterly dividend S$0.81 (S$0.66 ordinary + S$0.15 capital return, kept through 2027).",
   "base": {
     "roeCurrent": 0.16,
     "roeStable": 0.13,
-    "payoutRatio": 0.6,
+    "payoutRatio": 0.7,
     "stableGrowth": 0.03
   },
   "exitMetric": "pe",
@@ -13,7 +13,7 @@
   "rationale": {
     "roeCurrent": "ROE ~17% recently; falling rates trim it to ~16%.",
     "roeStable": "Long-run ROE for a top Asian bank.",
-    "payoutRatio": "Ordinary plus capital-return dividends ~60% of earnings.",
+    "payoutRatio": "Ordinary dividend S$0.66/qtr plus S$0.15 capital return through 2027 is ~75-80% of earnings for two years, then ~65%; ~70% average over 5 years.",
     "exitMultiple": "12x: DBS's historical range."
   },
   "thesis": {
@@ -28,12 +28,34 @@
       "Asia credit cycle"
     ],
     "watch": [
-      "Quarterly NIM",
-      "Dividend per share"
+      "Quarterly NIM (3Q26 1.87%, exit 1.90%)",
+      "FY27 guide: income growth mid-single-digit, cost/income low-40s",
+      "Capital return of 15c/qtr through 2027"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "The Close, Friday 4 Dec 2026 (10-year yield 5.01%, Fed hike priced for 9 Dec)",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"
+    },
+    {
+      "title": "DBS 3Q26 profit and dividend: quick take (Beansprout, 4 Nov 2026)",
+      "url": "https://growbeansprout.com/dbs-3q26-profit-dividend"
+    },
+    {
+      "title": "DBS third-quarter net profit at SGD 2.81 billion",
+      "url": "https://www.dbs.com/newsroom/DBS_third_quarter_net_profit_at_SGD_2_81_billion"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. No new company news found this week. Market backdrop: US 10-year yield ~5.0% and a Fed rate hike priced for 9 Dec; Nasdaq -2.4% on 4 Dec. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Payout 60% → 70%: capital-return dividend of S$0.15/qtr confirmed through 2027 (S$0.81/qtr total). ROE 16% and exit P/E 12x unchanged; 3Q26 profit fell 5% on trading income but NIM has stabilised."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

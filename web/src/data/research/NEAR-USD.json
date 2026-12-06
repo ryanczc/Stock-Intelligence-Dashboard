@@ -1,0 +1,36 @@
+{
+  "symbol": "NEAR-USD",
+  "asOf": "2026-12-06",
+  "summary": "NEAR: proof-of-stake layer-1 plus NEAR Intents, a cross-chain swap network ($10.4B volume in Q3 2026). Part of Intents fees buys back NEAR (28% recently) and gas is burned, but 2.5% annual inflation (~$98M a year) still exceeds fee revenue (~$52M gross, ~$8.5M to buybacks over the past year). ~$2.99 on 29 Nov. (Figures from the 30 Nov NEAR profile deck in your project files.)",
+  "noDcf": true,
+  "thesis": {
+    "text": "NEAR has real usage through Intents and a buyback, but token inflation is larger than the value returned to holders, so the price depends on Intents growing several times over.",
+    "bull": [
+      "Intents volume $10.4B in Q3 2026; fee switch since Feb 2026",
+      "Inflation cut to 1.6% approved",
+      "Spot ETF (Bitwise) launched Sep 2026"
+    ],
+    "bear": [
+      "Issuance (~$98M/yr) exceeds fees to holders (~$8.5M/yr)",
+      "Most Intents fees go to front-ends, not NEAR",
+      "Fell with the market on 4-5 Dec"
+    ],
+    "watch": [
+      "Intents volume and buyback share",
+      "Inflation cut going live",
+      "Your 30 Nov deck: base 2030 value $0.45"
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

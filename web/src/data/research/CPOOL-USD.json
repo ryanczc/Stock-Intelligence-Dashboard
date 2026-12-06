@@ -1,0 +1,38 @@
+{
+  "symbol": "CPOOL-USD",
+  "asOf": "2026-12-06",
+  "summary": "Clearpool (CPOOL): institutional on-chain lending (credit vaults, payment finance, cpUSD). Small-cap token, down heavily over the past year. Little fresh news found; its main risk is US rules on stablecoin yield (CLARITY Act).",
+  "noDcf": true,
+  "thesis": {
+    "text": "Clearpool has a real lending product, but little of it flows to CPOOL holders and the token is illiquid. A speculative holding.",
+    "bull": [
+      "Real institutional lending products",
+      "Payment-finance (PayFi) push"
+    ],
+    "bear": [
+      "Down >60% over the past year",
+      "Regulatory risk to on-chain yield",
+      "Thin liquidity"
+    ],
+    "watch": [
+      "Loan volume and fees",
+      "US stablecoin-yield rules"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Clearpool latest updates (CoinMarketCap)",
+      "url": "https://coinmarketcap.com/cmc-ai/clearpool/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

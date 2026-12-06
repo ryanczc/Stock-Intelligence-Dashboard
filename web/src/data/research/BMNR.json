@@ -1,19 +1,48 @@
 {
   "symbol": "BMNR",
-  "asOf": "2026-11-22",
-  "summary": "BitMine is an ether treasury company: value is mostly its ETH (plus cash) minus liabilities. A revenue DCF doesn't capture this. Value it as ETH holdings x ETH price plus cash, divided by shares; then compare to the share price (mNAV).",
+  "asOf": "2026-12-06",
+  "summary": "BitMine is an ether treasury company: ~6.09M ETH (~5% of supply) at an average cost of ~$3,353, plus cash and other stakes. With ETH at ~$1,390 (5 Dec 2026) the ETH is worth ~$8.5B, a ~$12B paper loss. Most ETH is staked (MAVAN). Value it as ETH holdings x ETH price plus cash, divided by shares, and compare to the share price (mNAV).",
   "noDcf": true,
   "thesis": {
-    "text": "BitMine is an ether treasury company: value is mostly its ETH (plus cash) minus liabilities. A revenue DCF doesn't capture this. Value it as ETH holdings x ETH price plus cash, divided by shares; then compare to the share price (mNAV).",
-    "bull": [],
-    "bear": [],
+    "text": "BMNR is a leveraged bet on ether with a staking income stream. Near its 5% supply goal, future value depends mostly on the ETH price and on whether the stock keeps a premium to its holdings.",
+    "bull": [
+      "~5% of all ETH; staking yields ~$245M a year (~2.6%)",
+      "ETH recovery from ~$1,800 lifts NAV directly"
+    ],
+    "bear": [
+      "ETH ~$1,390 (5 Dec) vs ~$3,353 average cost: ~$12B paper loss",
+      "Below-NAV trading would stop accretive share sales",
+      "Spot ether ETFs saw outflows in the 4-5 Dec sell-off"
+    ],
     "watch": [
       "Holdings per share vs share price (mNAV)",
+      "Staking revenue and yield",
       "Debt and preferred stock issued"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "BitMine's Ethereum holdings face $12B unrealized loss (KuCoin/Jinse, 5 Dec 2026)",
+      "url": "https://www.kucoin.com/news/flash/bitmine-s-ethereum-holdings-face-12-billion-floating-loss-as-eth-price-drops"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    },
+    {
+      "title": "BitMine announces ETH holdings reach 6.08 million tokens (16 Nov 2026)",
+      "url": "https://finviz.com/news/423162/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-118-billion"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "Thesis update (no DCF). ETH fell to ~$1,390 on 5 Dec in the crypto crash. BitMine holds 6.09M ETH at an average cost of ~$3,353, so the paper loss is ~$12B; holdings value roughly $8.5B. No change to the approach (value = ETH x price + cash)."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Thesis update (no DCF). Holdings 6.08M ETH (4.97% of supply) and $11.8B total at $1,823/ETH; 86% of ETH staked earning ~$245M a year. ETH weakness is the main driver."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

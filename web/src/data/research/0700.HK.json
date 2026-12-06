@@ -1,12 +1,12 @@
 {
   "symbol": "0700.HK",
-  "asOf": "2026-11-22",
-  "summary": "Tencent: WeChat, games, ads, fintech and cloud; steady double-digit profit growth and buybacks.",
+  "asOf": "2026-12-06",
+  "summary": "Tencent: WeChat (1.45B users), games, ads, fintech and cloud. Q3 2026 revenue RMB207B (+8%, below forecasts); adjusted net income -6% as AI capex jumped ~6x to RMB81B and free cash flow turned negative. Ads +19% and domestic games +18% remain strong.",
   "base": {
     "growthHigh": 0.09,
     "targetMargin": 0.35,
     "marginConvergenceYear": 3,
-    "salesToCapital": 1.8,
+    "salesToCapital": 1.3,
     "failureProbability": 0
   },
   "exitMetric": "pe",
@@ -14,7 +14,8 @@
   "rationale": {
     "growthHigh": "Games, ads (AI targeting) and payments: ~9% revenue growth.",
     "targetMargin": "Operating margin ~33% and rising as high-margin ads and games grow.",
-    "exitMultiple": "18x: China discount to US platform peers."
+    "exitMultiple": "18x: China discount to US platform peers.",
+    "salesToCapital": "Q3 2026 capex RMB81.4B (+527% YoY) for AI data centres; each yuan of new revenue now needs more capital, so 1.8 → 1.3."
   },
   "thesis": {
     "text": "Tencent combines WeChat, games, ads and payments; AI improves ad targeting and buybacks are large.",
@@ -24,18 +25,40 @@
       "Cloud and AI upside"
     ],
     "bear": [
+      "AI spending surge: Q3 2026 capex +527%, free cash flow -RMB69B, adjusted profit -6%",
       "China regulation",
       "US-China tensions",
       "Gaming approval cycles"
     ],
     "watch": [
-      "Ad revenue growth",
-      "Game launches",
-      "Buyback pace"
+      "Capex vs AI revenue (cloud, ads targeting)",
+      "Ad revenue growth (Q3 +19%)",
+      "Buyback pace given negative free cash flow"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "The Close, Friday 4 Dec 2026 (10-year yield 5.01%, Fed hike priced for 9 Dec)",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"
+    },
+    {
+      "title": "Tencent profit dips as AI infrastructure spending rises sixfold (SCMP, 18 Nov 2026)",
+      "url": "https://www.scmp.com/tech/big-tech/article/3374902/tencent-profit-dips-sixfold-increase-ai-infrastructure-spending-sacrifices-margin"
+    },
+    {
+      "title": "Tencent Q3 2026 revenue RMB207.3B vs RMB210.5B expected (Newsquawk)",
+      "url": "https://www.newsquawk.com/headlines/tencent-700-hk-q3-2026-cny-revenue-20734bln-exp-21053bln"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. No new company news found this week. Market backdrop: US 10-year yield ~5.0% and a Fed rate hike priced for 9 Dec; Nasdaq -2.4% on 4 Dec. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Sales-to-capital 1.8 → 1.3 after Q3 2026: AI capex up ~6x to RMB81B, free cash flow negative, adjusted profit -6%. Growth 9%, target margin 35% and exit P/E 18x unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

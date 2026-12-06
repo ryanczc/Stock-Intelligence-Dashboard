@@ -1,6 +1,6 @@
 {
   "symbol": "AAPL",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-06",
   "summary": "Mature consumer hardware plus a high-margin services business; huge buybacks.",
   "base": {
     "growthHigh": 0.06,
@@ -34,8 +34,21 @@
       "Regulatory rulings"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "The Close, Friday 4 Dec 2026 (10-year yield 5.01%, Fed hike priced for 9 Dec)",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. No new company news found this week. Market backdrop: US 10-year yield ~5.0% and a Fed rate hike priced for 9 Dec; Nasdaq -2.4% on 4 Dec. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q4 FY26 record quarter (early Nov) was in line with the existing case; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."
