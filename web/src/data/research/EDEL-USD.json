@@ -1,0 +1,37 @@
+{
+  "symbol": "EDEL-USD",
+  "asOf": "2026-12-06",
+  "summary": "Edel Finance (EDEL): on-chain lending and borrowing for tokenized stocks; launched Nov 2025. EDEL is a governance/incentive token with no claim on stocks or the company. At launch, Bubblemaps alleged ~30% of supply was sniped by linked wallets; the team disputed it.",
+  "noDcf": true,
+  "thesis": {
+    "text": "EDEL is an early, small token in tokenized-stock lending. The launch allegations and concentrated holdings are a governance risk.",
+    "bull": [
+      "Tokenized-stock lending is a growing niche"
+    ],
+    "bear": [
+      "Launch sniping allegation (~30% of supply, Nov 2025)",
+      "Token gives no claim on revenue",
+      "Team tokens vesting"
+    ],
+    "watch": [
+      "Product usage (loans outstanding)",
+      "Large holder wallet moves"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Edel Finance wallets snipe 30% of token (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/edel-finance-wallets-snipe-30-token-11m-bubblemaps?rand=6792"
+    },
+    {
+      "title": "What is Edel (EDEL)? (CoinMarketCap)",
+      "url": "https://coinmarketcap.com/cmc-ai/edel/what-is/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

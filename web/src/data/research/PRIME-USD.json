@@ -1,0 +1,38 @@
+{
+  "symbol": "PRIME-USD",
+  "asOf": "2026-12-06",
+  "summary": "Echelon Prime (PRIME): token of the Parallel card game and AI-agent ecosystem. ~$0.10, down ~35% in 30 days (to 1 Dec). Bitget delisted PRIME/USDT on 27 Nov. A proposal would burn 90% of tokens spent in-game, and a planned PRIME Pass would fund buybacks.",
+  "noDcf": true,
+  "thesis": {
+    "text": "PRIME depends on Parallel's game gaining players. Burns and buybacks are planned but small so far, and exchange delistings reduce access.",
+    "bull": [
+      "90% burn of in-game spending (proposal)",
+      "PRIME Pass buybacks planned"
+    ],
+    "bear": [
+      "Bitget delisting (27 Nov 2026)",
+      "Down ~35% in 30 days",
+      "Gaming adoption uncertain"
+    ],
+    "watch": [
+      "Player numbers and burns",
+      "Further delistings"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Echelon Prime latest updates (CoinMarketCap, 1 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/echelon-prime/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

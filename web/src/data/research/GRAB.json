@@ -1,9 +1,9 @@
 {
   "symbol": "GRAB",
-  "asOf": "2026-11-22",
-  "summary": "Southeast Asia super-app (rides, food delivery, fintech). Turned GAAP-profitable in 2025; growing ~20% with margins expanding; large net cash.",
+  "asOf": "2026-12-06",
+  "summary": "Southeast Asia super-app (rides, food delivery, fintech). Q3 2026 revenue $1.11B (+27%), record adjusted EBITDA $237M (21% margin), TTM adjusted free cash flow $533M; FY26 guide raised to revenue $4.15-4.20B and adjusted EBITDA $790-800M. Net cash ~$5.0B; $400M of buybacks in Sep-Oct.",
   "base": {
-    "growthHigh": 0.17,
+    "growthHigh": 0.2,
     "targetMargin": 0.14,
     "marginConvergenceYear": 6,
     "salesToCapital": 2,
@@ -20,7 +20,7 @@
   "exitMetric": "pe",
   "exitMultiple": 28,
   "rationale": {
-    "growthHigh": "Revenue growth ~20% now (deliveries, mobility, lending); ~17% average over 5 years.",
+    "growthHigh": "Q3 2026 revenue +27% (30% constant currency), FY26 guide ~$4.2B; financial services +124%. Assume ~20% a year over 5 years as the fintech boost fades.",
     "targetMargin": "Uber's operating margin is heading to mid-teens; Grab follows with lower prices in its markets.",
     "marginConvergenceYear": "Margin expansion is gradual, reaching target around year 6.",
     "exitMultiple": "28x: still growing double digits in year 5, similar to Uber/DoorDash on forward earnings."
@@ -38,13 +38,30 @@
       "Margins still thin"
     ],
     "watch": [
-      "Adjusted EBITDA and free cash flow growth",
-      "Possible GoTo merger news",
-      "Lending book quality"
+      "Adjusted EBITDA vs raised FY26 guide ($790-800M)",
+      "Loan book quality: $2.7B book (+200%), NPL 2.6%",
+      "Buyback pace ($500M left) and any GoTo merger news"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "The Close, Friday 4 Dec 2026 (10-year yield 5.01%, Fed hike priced for 9 Dec)",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"
+    },
+    {
+      "title": "Grab reports third quarter 2026 results, raises full-year guidance (3 Nov 2026)",
+      "url": "https://www.grab.com/sg/press/others/grab-reports-third-quarter-2026-results-raises-full-year-guidance/"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. No new company news found this week. Market backdrop: US 10-year yield ~5.0% and a Fed rate hike priced for 9 Dec; Nasdaq -2.4% on 4 Dec. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Growth 17% → 20% after Q3 2026: revenue +27%, record adjusted EBITDA $237M and FY26 guidance raised. Target margin 14% and exit P/E 28x unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

@@ -1,0 +1,40 @@
+{
+  "symbol": "PYTH-USD",
+  "asOf": "2026-12-06",
+  "summary": "Pyth Network: price-data oracle for blockchains and, via Pyth Pro, for institutions. Pyth Pro recurring revenue ~$11.5M at end-September (276 paying accounts; ~$13.7M claimed for October). Since October, eligible product revenue buys PYTH into a reserve (held, not burned). ~$0.04, down ~34% in 30 days (to 4 Dec).",
+  "noDcf": true,
+  "thesis": {
+    "text": "PYTH has one of the clearest links between revenue and the token (revenue-funded buybacks), but revenue (~$12-14M a year) is still small relative to the token's value.",
+    "bull": [
+      "Revenue-funded PYTH buybacks (OP-PIP-136)",
+      "Pyth Pro growing; hired ex-Nasdaq compliance head (Nov 2026)",
+      "Data for LayerZero's ATLAS exchange"
+    ],
+    "bear": [
+      "Revenue ~$12-14M a year is small",
+      "Bought tokens are held, not burned",
+      "Down ~34% in 30 days"
+    ],
+    "watch": [
+      "Pyth Pro recurring revenue",
+      "Monthly buyback size",
+      "Token unlocks"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Pyth Network latest updates (CoinMarketCap, 4 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/pyth-network/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

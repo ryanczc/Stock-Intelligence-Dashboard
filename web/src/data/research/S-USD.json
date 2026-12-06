@@ -1,0 +1,38 @@
+{
+  "symbol": "S-USD",
+  "asOf": "2026-12-06",
+  "summary": "Sonic (formerly Fantom): fast EVM layer-1. Sonic Labs has switched to a business-first strategy, added fee monetization meant to make S deflationary, and had management changes and an OTC token sale. No fresh news found this week.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Sonic has fast technology but weak adoption and a history of management turnover. The fee-burn model helps only if usage grows.",
+    "bull": [
+      "Fee monetization to burn S",
+      "Native USDC support"
+    ],
+    "bear": [
+      "Board/management turnover",
+      "OTC token sales add supply",
+      "Questions about total supply (audit)"
+    ],
+    "watch": [
+      "Daily transactions and fees burned",
+      "Further OTC sales"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sonic Labs unveils fee monetization system (The Block)",
+      "url": "https://www.theblock.co/news/ecosystems/2025-11-12-sonic-labs-fee-monetization-system-378505"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

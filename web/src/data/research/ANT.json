@@ -1,0 +1,67 @@
+{
+  "symbol": "ANT",
+  "asOf": "2026-12-06",
+  "summary": "Anthropic (the company that makes Claude, which wrote this file - see the conflict note in the thesis). Listed 19 Nov 2026 at $83; ~$126 on 4 Dec (~$1.7T). Q3 2026 revenue $17.0B (vs $1.4B a year before), run-rate ~$81B, operating margin -3% in Q3. IPO raised ~$105B; ~13.2B shares outstanding but ~18.1B fully diluted. Amazon ~14.6%, Google ~13.4%.",
+  "base": {
+    "growthHigh": 0.45,
+    "targetMargin": 0.22,
+    "marginConvergenceYear": 6,
+    "salesToCapital": 1.5,
+    "waccInitial": 0.1,
+    "failureProbability": 0.05
+  },
+  "bear": {
+    "growthHigh": 0.28,
+    "targetMargin": 0.12
+  },
+  "bull": {
+    "growthHigh": 0.6,
+    "targetMargin": 0.3
+  },
+  "exitMetric": "pe",
+  "exitMultiple": 35,
+  "rationale": {
+    "growthHigh": "Trailing revenue ~$35B but run-rate ~$81B; 45% a year over 5 years from the trailing base assumes growth slows sharply after 2027.",
+    "targetMargin": "Q3 2026 operating margin -3%; 22% assumes compute costs fall as a share of revenue, below mature software margins.",
+    "marginConvergenceYear": "Takes time while training spend is heavy.",
+    "salesToCapital": "Much compute is rented from cloud partners, so less owned capital than SpaceX or Alphabet.",
+    "waccInitial": "New listing, unproven margins, fast-moving competition.",
+    "failureProbability": "Small chance competition or a funding crunch breaks the model.",
+    "exitMultiple": "35x year-5 earnings if still growing fast then."
+  },
+  "thesis": {
+    "text": "Conflict of interest: Claude is made by Anthropic, so treat this file with extra scepticism and rely on your own judgement. On the numbers, revenue is growing more than 10x a year and the company is near break-even, but the price already assumes it becomes one of the largest companies in the world.",
+    "bull": [
+      "Revenue run-rate ~$81B; Q3 revenue ~12x a year earlier",
+      "Operating margin improved to -3% (Q3 2026) from -224%",
+      "~$230B of cash after the IPO"
+    ],
+    "bear": [
+      "~$1.7T value on ~$35B of trailing revenue",
+      "Competes with OpenAI, Google and others that also spend heavily on compute",
+      "Lock-up releases from Q1 2027; fully diluted shares ~37% above outstanding"
+    ],
+    "watch": [
+      "Q4 2026 results (24 Feb 2027)",
+      "Revenue run-rate vs AI-lab peers",
+      "Lock-up release dates",
+      "Nasdaq-100 inclusion 21 Dec"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Anthropic (ANT) IPO price, financials and ownership (DividendData)",
+      "url": "https://www.dividenddata.com/stocks/ant"
+    },
+    {
+      "title": "Anthropic joins Nasdaq-100 on 21 Dec as lock-ups keep employee wealth on paper (BigGo Finance)",
+      "url": "https://finance.biggo.com/news/7b45edc8-d7c1-4304-a660-03f7cbfbc0d8"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}

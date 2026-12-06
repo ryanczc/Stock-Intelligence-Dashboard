@@ -1,0 +1,37 @@
+{
+  "symbol": "MNT-USD",
+  "asOf": "2026-12-06",
+  "summary": "Mantle: an Ethereum layer-2 network backed by Bybit, with a large treasury. MNT is down ~23% in 30 days (to 4 Dec); recent news is technical (node patch, post-quantum multisig plan). No unlock or buyback news.",
+  "noDcf": true,
+  "thesis": {
+    "text": "MNT is tied to Bybit's ecosystem and Mantle's treasury; the token has little direct fee capture, so it trades mainly on exchange support and market mood.",
+    "bull": [
+      "Large treasury",
+      "Bybit distribution"
+    ],
+    "bear": [
+      "Little direct value capture for the token",
+      "Down ~23% in 30 days"
+    ],
+    "watch": [
+      "Treasury use and any buyback",
+      "Network activity vs other layer-2s"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mantle latest updates (CoinMarketCap, 4 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/mantle/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

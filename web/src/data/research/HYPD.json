@@ -1,0 +1,40 @@
+{
+  "symbol": "HYPD",
+  "asOf": "2026-12-06",
+  "summary": "Hyperion DeFi: a HYPE (Hyperliquid token) treasury company that also earns staking and DeFi income. ~1.85M HYPE at 30 Sep 2026 after selling ~$13M during Q3; Q3 net income $39.6M (mostly token gains), first positive operating income, $8.6M debt repaid, $20M buyback started. Market value ~$32M vs ~$110-120M of HYPE (mNAV ~0.3x).",
+  "noDcf": true,
+  "thesis": {
+    "text": "HYPD trades far below the value of its HYPE (~0.3x), so the stock is a discounted HYPE bet, but the discount reflects small size, low liquidity and a history of selling tokens. The buyback is the main lever to close the gap.",
+    "bull": [
+      "Trades at ~0.3x the value of its HYPE",
+      "$20M buyback authorised; debt repaid",
+      "Staking and DeFi revenue growing (+168% y/y in Q3)"
+    ],
+    "bear": [
+      "Sold HYPE in Q3 instead of holding",
+      "Very small and illiquid stock",
+      "HYPE fell to ~$57-62 in early December"
+    ],
+    "watch": [
+      "Buyback execution",
+      "HYPE holdings per share",
+      "HYPE price and Hyperliquid volumes"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Hyperion DeFi reports $39.6M Q3 net income, launches buyback (Crypto Briefing)",
+      "url": "https://cryptobriefing.com/hyperion-defi-q3-net-income-buyback/"
+    },
+    {
+      "title": "Hyperion DeFi HYPE holdings (The Block)",
+      "url": "https://www.theblock.co/treasuries/hypd"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

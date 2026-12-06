@@ -1,0 +1,64 @@
+{
+  "symbol": "ZETA",
+  "asOf": "2026-12-06",
+  "summary": "Zeta Global: AI marketing cloud built on its own consumer data. Q3 2026 revenue $492.7M (+46%, +30% organic), adjusted EBITDA margin 24.6%, free cash flow $81.5M, GAAP net income $38.3M. 2026 guide raised to revenue ~$1.855B (+42%), FCF ~$271M. Bought Marigold's enterprise business; early 2027 talk is ~20%+ organic growth.",
+  "base": {
+    "growthHigh": 0.19,
+    "targetMargin": 0.17,
+    "marginConvergenceYear": 5,
+    "salesToCapital": 2.5,
+    "failureProbability": 0.02
+  },
+  "bear": {
+    "growthHigh": 0.12,
+    "targetMargin": 0.12
+  },
+  "bull": {
+    "growthHigh": 0.25,
+    "targetMargin": 0.22
+  },
+  "exitMetric": "pe",
+  "exitMultiple": 28,
+  "rationale": {
+    "growthHigh": "2026 guide +42% (27% organic); management points to ~20%+ organic growth to start 2027; 19% average over 5 years.",
+    "targetMargin": "Q3 2026 GAAP operating margin ~9% (adjusted EBITDA 24.6%); 17% as stock pay falls relative to revenue.",
+    "marginConvergenceYear": "Steady expansion.",
+    "salesToCapital": "Software; reinvestment mostly acquisitions.",
+    "failureProbability": "Profitable and cash-generative; small risk from leverage to ad budgets.",
+    "exitMultiple": "28x year-5 earnings for mid-teens growth then."
+  },
+  "thesis": {
+    "text": "Zeta keeps beating and raising (21 quarters in a row) and has turned GAAP-profitable, but much of 2026 growth is from acquisitions and stock-based pay is high. A fair price needs ~20% organic growth to continue.",
+    "bull": [
+      "21st straight beat-and-raise; organic growth 30% in Q3 2026",
+      "GAAP profitable; FCF margin 16.5%",
+      "Athena AI agent driving adoption"
+    ],
+    "bear": [
+      "Growth flattered by Marigold and political revenue",
+      "Net dilution ~3-4% a year",
+      "Marketing budgets are cyclical if the US economy slows"
+    ],
+    "watch": [
+      "2027 guidance in February (organic growth '20s')",
+      "FCF conversion vs 65% target",
+      "Integration of Marigold, Senso and Digital Audience"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Zeta Global raises 2026 revenue forecast to $1.855B after 46% Q3 jump (PPC Land)",
+      "url": "https://ppc.land/zeta-global-raises-2026-revenue-forecast-to-1-855bn-after-46-q3-jump/"
+    },
+    {
+      "title": "Zeta Global Q3 2026 results (SEC 8-K exhibit 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001851003/000119312526453558/zeta-ex99_1.htm"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "symbol": "CHEX-USD",
+  "asOf": "2026-12-06",
+  "summary": "Chintai (CHEX): regulated platform for tokenizing real-world assets. Micro-cap; very volatile (e.g. +71% in a day in Sep 2026). No fresh news found.",
+  "noDcf": true,
+  "thesis": {
+    "text": "CHEX is a small, illiquid bet on real-world-asset tokenization. Price moves are driven by thin trading rather than business news.",
+    "bull": [
+      "Licensed tokenization infrastructure",
+      "Real-world-asset theme"
+    ],
+    "bear": [
+      "Very thin liquidity",
+      "Little public data on revenue"
+    ],
+    "watch": [
+      "Tokenization deals announced",
+      "Liquidity on exchanges"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Chintai (CHEX) latest updates (CoinMarketCap)",
+      "url": "https://coinmarketcap.com/cmc-ai/chex-token/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

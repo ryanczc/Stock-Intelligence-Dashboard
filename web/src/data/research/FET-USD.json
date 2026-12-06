@@ -1,0 +1,38 @@
+{
+  "symbol": "FET-USD",
+  "asOf": "2026-12-06",
+  "summary": "Artificial Superintelligence Alliance (FET; Fetch.ai, SingularityNET and others merged): AI-agent tools and its own ASI:Chain (testnet expected December, mainnet maybe 2027). ~$0.09-0.10 on 5 Dec after a ~21% one-day fall; Bithumb ends FET trading on 7 Dec.",
+  "noDcf": true,
+  "thesis": {
+    "text": "FET is an AI-narrative token without clear revenue to holders, and the alliance has had disputes and delistings. Treat as speculative.",
+    "bull": [
+      "ASI:Chain testnet expected December 2026",
+      "Strong AI narrative"
+    ],
+    "bear": [
+      "No clear fee capture for the token",
+      "Delisting from Bithumb (7 Dec)",
+      "Down sharply in the 4-5 Dec crash"
+    ],
+    "watch": [
+      "ASI:Chain testnet and mainnet dates",
+      "Exchange listings"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Artificial Superintelligence Alliance latest updates (CoinMarketCap, 5 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/artificial-superintelligence-alliance/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

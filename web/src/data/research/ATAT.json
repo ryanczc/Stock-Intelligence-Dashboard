@@ -1,9 +1,9 @@
 {
   "symbol": "ATAT",
-  "asOf": "2026-11-22",
-  "summary": "Atour: Chinese mid-to-upscale hotel franchisor with a fast-growing retail (sleep products) arm. Asset-light, high cash returns, pays dividends; China consumer and country risk apply.",
+  "asOf": "2026-12-06",
+  "summary": "Atour: Chinese mid-to-upscale hotel franchisor with a fast-growing retail (sleep products) arm. Q3 2026 revenue +30.5% (retail +61%), adjusted net income +26%; FY26 revenue guide +33-35%. But same-hotel RevPAR fell 4.2%, so growth now leans on new hotels and retail. Asset-light, net cash, pays dividends; China consumer and country risk apply.",
   "base": {
-    "growthHigh": 0.15,
+    "growthHigh": 0.18,
     "targetMargin": 0.22,
     "marginConvergenceYear": 3,
     "salesToCapital": 3,
@@ -20,7 +20,7 @@
   "exitMetric": "pe",
   "exitMultiple": 15,
   "rationale": {
-    "growthHigh": "Hotel openings (~20% a year) plus retail growing faster; ~15% blended as the base grows.",
+    "growthHigh": "FY26 revenue guide +33-35% and Q3 +30.5%; hotel count +17.5% with 778 in the pipeline. Assume ~18% a year over 5 years as retail growth slows and same-hotel RevPAR stays soft.",
     "targetMargin": "Current operating margin ~22%; franchise model keeps it there.",
     "salesToCapital": "Franchisees fund most hotels, so little capital is needed.",
     "exitMultiple": "15x: China consumer names trade at a discount to US peers for country risk."
@@ -33,18 +33,40 @@
       "Shareholder returns (dividends, buybacks)"
     ],
     "bear": [
+      "Same-hotel RevPAR down 4.2% in Q3 2026 (occupancy 79.5% vs 81.1%): Chinese travel pricing is weakening",
       "China consumer slowdown and hotel price (RevPAR) pressure",
       "US-China delisting or tariff risk for the ADR",
       "Brand competition (Huazhu, Jinjiang)"
     ],
     "watch": [
-      "RevPAR trend",
-      "Retail revenue growth",
+      "Same-hotel RevPAR: does the Q3 -4.2% decline deepen?",
+      "Retail growth (Q3 +61%) and its lower margin",
       "Dividend/buyback announcements"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "The Close, Friday 4 Dec 2026 (10-year yield 5.01%, Fed hike priced for 9 Dec)",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"
+    },
+    {
+      "title": "Atour Q3 2026 unaudited financial results (10 Nov 2026)",
+      "url": "https://finviz.com/news/419773/atour-lifestyle-holdings-limited-reports-third-quarter-2026-unaudited-financial-results"
+    },
+    {
+      "title": "Atour shares fall as same-hotel revenue declines (10 Nov 2026)",
+      "url": "https://finviz.com/news/420230/atour-lifestyle-shares-fall-nearly-4-as-same-hotel-revenue-declines-despite-305-sales-growth"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "No material change. No new company news found this week. Market backdrop: US 10-year yield ~5.0% and a Fed rate hike priced for 9 Dec; Nasdaq -2.4% on 4 Dec. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Growth 15% → 18% after Q3 2026: revenue +30.5%, retail +61%, FY26 guide raised to +33-35%. Target margin 22% and exit P/E 15x unchanged. New risk: same-hotel RevPAR fell 4.2% (shares fell ~4% on the day)."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

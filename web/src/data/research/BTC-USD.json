@@ -1,0 +1,49 @@
+{
+  "symbol": "BTC-USD",
+  "asOf": "2026-12-06",
+  "summary": "Bitcoin: the largest crypto asset. Fell from ~$86k in early October 2026 to ~$59-65k in late November; corporate treasuries (e.g. Strategy) and ETFs are large holders.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Bitcoin is a scarce digital store of value whose price is driven by liquidity, ETF and treasury-company demand, and risk appetite. After a ~30% fall from October, sentiment is weak; there is no cash flow to anchor value, so size it as a speculative position.",
+    "bull": [
+      "Fixed supply; ETFs and companies hold a growing share",
+      "Washouts of leveraged buyers have historically preceded recoveries"
+    ],
+    "bear": [
+      "Fell below $50k on 4 Dec for the first time since 2024; ~50% down in 2026",
+      "Quantum-computing fears now move the price; a migration to new signatures will take years",
+      "Fed expected to raise rates on 9 Dec; ETF outflows (-$1.8B in the week to 4 Dec)",
+      "Treasury companies (Strategy etc.) are under water and could become sellers"
+    ],
+    "watch": [
+      "Fed decision 9 Dec and CPI 10 Dec",
+      "Spot ETF flows",
+      "Any credible quantum news vs rumours",
+      "Strategy mNAV and funding"
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    },
+    {
+      "title": "Bitcoin crash: why BTC slid under $42,000 on 5 Dec 2026 (CoinGabbar)",
+      "url": "https://www.coingabbar.com/en/bitcoin-crash-btc-price-below-42000-quantum-rumors"
+    },
+    {
+      "title": "Strategy buys another 485 BTC as bitcoin tumbles (The Block, 16 Nov 2026)",
+      "url": "https://theblock.co/news/business/2026-11-16-this-dip-could-use-a-little-orange-michael-saylor-strategy-bitcoin-tumbles-440886"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "Thesis update. Bitcoin fell ~16% on 4-5 Dec to ~$42-44k (lowest since 2024) after an unverified claim that OpenAI had broken 'most cryptography' (an OpenAI scientist denied it); $3.6B of liquidations, US bitcoin ETFs -$1.8B on the week, Fed hike priced for 9 Dec."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "symbol": "ASST",
+  "asOf": "2026-12-06",
+  "summary": "Strive (merged with Semler Scientific): a bitcoin treasury company. 43,452 BTC on 27 Nov 2026, $461.8M cash, ~127.7M common shares (130.4M fully diluted) and 14.0M SATA preferred. Still buying small amounts (48 BTC at ~$62k in late Nov) with at-the-market share sales. Value it as BTC x price plus cash, minus preferred and debt, per share (mNAV).",
+  "noDcf": true,
+  "thesis": {
+    "text": "ASST is a smaller, leveraged bitcoin bet funded partly with preferred stock. With bitcoin at ~$43k, holdings are worth ~$1.9B, and the preferred dividends make the equity more sensitive to further falls.",
+    "bull": [
+      "43,452 BTC plus $462M cash gives a cushion for preferred dividends",
+      "Buys more bitcoin cheaply if it can issue stock above NAV"
+    ],
+    "bear": [
+      "Bitcoin fell to ~$43k on 5 Dec, below recent purchase prices",
+      "SATA/SATS preferred rank ahead of common shareholders",
+      "At-the-market share sales dilute holders when mNAV is near or below 1"
+    ],
+    "watch": [
+      "Weekly 8-K holdings updates",
+      "mNAV (share price vs BTC per share)",
+      "Cash vs preferred dividend needs"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Strive 8-K, 30 Nov 2026 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/asst-20261130.htm"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

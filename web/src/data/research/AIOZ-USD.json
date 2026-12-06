@@ -1,0 +1,38 @@
+{
+  "symbol": "AIOZ-USD",
+  "asOf": "2026-12-06",
+  "summary": "AIOZ Network: decentralised storage, video streaming and AI compute network. ~$0.06, down ~33% in 30 days (to 4 Dec). Security hard fork scheduled 17 Nov; a 5% inflation rate starts 25 Dec 2026.",
+  "noDcf": true,
+  "thesis": {
+    "text": "AIOZ is a small DePIN (decentralised infrastructure) token. New 5% inflation from 25 Dec adds supply, so it needs real usage growth to hold value.",
+    "bull": [
+      "Working storage and streaming products",
+      "AI compute angle"
+    ],
+    "bear": [
+      "5% inflation from 25 Dec 2026",
+      "Down ~33% in 30 days",
+      "Small and illiquid"
+    ],
+    "watch": [
+      "Network usage and paid storage",
+      "Inflation start on 25 Dec"
+    ]
+  },
+  "sources": [
+    {
+      "title": "AIOZ Network latest updates (CoinMarketCap, 4 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/aioz-network/latest-updates"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}
