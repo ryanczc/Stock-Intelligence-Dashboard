@@ -1,0 +1,51 @@
+{
+  "symbol": "ASST",
+  "asOf": "2026-12-13",
+  "summary": "Strive (merged with Semler Scientific): a bitcoin treasury company, now the second-largest public holder after Strategy. 44,210 BTC after buying 758 BTC (~$34.6M) in the week to 6 Dec 2026; $454M cash; ~119.7M Class A shares; ~14.0M SATA and ~7.2M SATS preferred. Value it as BTC x price plus cash, minus preferred and debt, per share (mNAV).",
+  "noDcf": true,
+  "thesis": {
+    "text": "ASST is a smaller, leveraged bitcoin bet funded partly with preferred stock. With bitcoin at ~$43k, holdings are worth ~$1.9B, and the preferred dividends make the equity more sensitive to further falls.",
+    "bull": [
+      "43,452 BTC plus $462M cash gives a cushion for preferred dividends",
+      "Buys more bitcoin cheaply if it can issue stock above NAV"
+    ],
+    "bear": [
+      "Bitcoin fell to ~$43k on 5 Dec, below recent purchase prices",
+      "SATA/SATS preferred rank ahead of common shareholders",
+      "At-the-market share sales dilute holders when mNAV is near or below 1"
+    ],
+    "watch": [
+      "Weekly 8-K holdings updates",
+      "mNAV (share price vs BTC per share)",
+      "Cash vs preferred dividend needs"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Strive buys 758 BTC, becomes largest public holder after Strategy (7 Dec 2026)",
+      "url": "https://theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115"
+    },
+    {
+      "title": "Bitcoin climbs back above $51,000 (9 Dec 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+    },
+    {
+      "title": "Strive 8-K, 30 Nov 2026 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/asst-20261130.htm"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-13",
+      "text": "Thesis update (no DCF). Bought 758 BTC (~$34.6M) in the week to 6 Dec, taking holdings to 44,210 BTC and passing Metaplanet (which may sell up to 15% of its BTC). Cash $454M (from $462M). Small at-the-market share and SATS preferred sales. TD Cowen cut its 2027 bitcoin forecast to $104k and lowered treasury-stock targets. No change to the approach."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}
