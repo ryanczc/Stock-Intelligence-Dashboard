@@ -1,19 +1,60 @@
 {
   "symbol": "BMNR",
-  "asOf": "2026-11-22",
-  "summary": "BitMine is an ether treasury company: value is mostly its ETH (plus cash) minus liabilities. A revenue DCF doesn't capture this. Value it as ETH holdings x ETH price plus cash, divided by shares; then compare to the share price (mNAV).",
+  "asOf": "2026-12-13",
+  "summary": "BitMine is an ether treasury company: 6.10M ETH (4.99% of supply, 6 Dec 2026) at an average cost of ~$3,350, plus $359M cash and ~$285M of 'moonshot' stakes. Total holdings ~$9.5B with ETH at ~$1,450, a ~$11B paper loss. 86% of the ETH is staked (MAVAN), targeting ~$303M a year of staking income. Value it as ETH holdings x ETH price plus cash, divided by shares, and compare to the share price (mNAV).",
   "noDcf": true,
   "thesis": {
-    "text": "BitMine is an ether treasury company: value is mostly its ETH (plus cash) minus liabilities. A revenue DCF doesn't capture this. Value it as ETH holdings x ETH price plus cash, divided by shares; then compare to the share price (mNAV).",
-    "bull": [],
-    "bear": [],
+    "text": "BMNR is a leveraged bet on ether with a staking income stream. Near its 5% supply goal, future value depends mostly on the ETH price and on whether the stock keeps a premium to its holdings.",
+    "bull": [
+      "~5% of all ETH; staking yields ~$245M a year (~2.6%)",
+      "ETH recovery from ~$1,800 lifts NAV directly"
+    ],
+    "bear": [
+      "ETH ~$1,390 (5 Dec) vs ~$3,353 average cost: ~$12B paper loss",
+      "Below-NAV trading would stop accretive share sales",
+      "Spot ether ETFs saw outflows in the 4-5 Dec sell-off"
+    ],
     "watch": [
       "Holdings per share vs share price (mNAV)",
-      "Debt and preferred stock issued"
+      "Staking income vs ~$303M/yr target",
+      "What BitMine does now the 5% goal is reached (buybacks, issuance)"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "BitMine: ETH holdings reach 6.10M tokens, $9.5B total holdings (7 Dec 2026)",
+      "url": "https://cryptobriefing.com/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-10-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-9-5-billion/"
+    },
+    {
+      "title": "ETH volatility falls, ETH ~$1,500 (9 Dec 2026)",
+      "url": "https://cryptoticker.io/sv/radsloindex-dvol-135-till-76-ethereum-kurs-1500-dollar/"
+    },
+    {
+      "title": "BitMine's Ethereum holdings face $12B unrealized loss (KuCoin/Jinse, 5 Dec 2026)",
+      "url": "https://www.kucoin.com/news/flash/bitmine-s-ethereum-holdings-face-12-billion-floating-loss-as-eth-price-drops"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    },
+    {
+      "title": "BitMine announces ETH holdings reach 6.08 million tokens (16 Nov 2026)",
+      "url": "https://finviz.com/news/423162/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-608-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-118-billion"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-13",
+      "text": "Thesis update (no DCF). Holdings 6.10M ETH on 6 Dec (+8,623 ETH in the week), essentially at the 5%-of-supply goal, so buying has slowed sharply. 5.23M ETH staked; staking income at full staking ~$303M/yr (3.42% yield). Cash fell to $359M. ETH recovered to ~$1,500 on 9 Dec from ~$1,390. No change to the approach."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "Thesis update (no DCF). ETH fell to ~$1,390 on 5 Dec in the crypto crash. BitMine holds 6.09M ETH at an average cost of ~$3,353, so the paper loss is ~$12B; holdings value roughly $8.5B. No change to the approach (value = ETH x price + cash)."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Thesis update (no DCF). Holdings 6.08M ETH (4.97% of supply) and $11.8B total at $1,823/ETH; 86% of ETH staked earning ~$245M a year. ETH weakness is the main driver."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

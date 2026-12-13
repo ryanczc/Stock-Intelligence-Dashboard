@@ -1,6 +1,6 @@
 {
   "symbol": "VST",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-13",
   "summary": "Largest US competitive power producer (gas + nuclear) with retail arm; benefits from data-centre power demand and nuclear PPAs; strong buybacks.",
   "base": {
     "growthHigh": 0.07,
@@ -43,8 +43,37 @@
       "PJM capacity auction results"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Vistra and Constellation soar 11% in a week as AI power stocks roar back (3 Dec 2026)",
+      "url": "https://www.tikr.com/blog/vistra-and-constellation-energy-soar-11-in-a-week-as-ai-power-stocks-roar-back-time-to-buy"
+    },
+    {
+      "title": "Fed hikes to 4.00-4.25% and projects more hikes in 2027 (9 Dec 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+    },
+    {
+      "title": "BMO Capital Markets lowers expectations for Vistra (MarketBeat, 4 Dec 2026)",
+      "url": "https://marketbeat.com/instant-alerts/analyst-bmo-capital-markets-has-lowered-expectations-for-vistra-nyse-vst-stock-price-2026-12-04"
+    },
+    {
+      "title": "What would a Texas data center slowdown do to Vistra stock? (Trefis, 4 Dec 2026)",
+      "url": "https://trefis.com/stock/vst/articles/631386/what-would-a-texas-data-center-slowdown-do-to-vistra-stock/2026-12-04"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-13",
+      "text": "No change to inputs. New (2 Dec): a joint venture with Diamondback Energy and Helix Digital to power an AI data-centre campus at Bryant Ranch near Midland, Texas: Vistra builds and runs 486 MW under a 15-year contract, ~$2.3B total investment, operating from Q4 2027. Supports the data-centre demand thesis but is small versus Vistra's ~41 GW fleet. VST and CEG both rose ~11% in the week to 3 Dec."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change. BMO lowered its price target (4 Dec) and the market is debating a slowdown in Texas data-centre demand; no change in Vistra's guidance. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q3 2026 results (6 Nov) already reflected; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."
