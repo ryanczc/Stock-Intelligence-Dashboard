@@ -9,12 +9,15 @@
     "CPOOL-USD",
     "EDEL-USD",
     "FET-USD",
+    "FPS",
     "GRAB",
     "HYPD",
+    "IREN",
     "KNTQ-USD",
     "MNT-USD",
     "MSTR",
     "NEAR-USD",
+    "NOW",
     "PENDLE",
     "PENDLE-USD",
     "PRIME-USD",
@@ -39,14 +42,11 @@
     "C38U.SI",
     "CEG",
     "D05.SI",
-    "FPS",
     "GOOGL",
-    "IREN",
-    "NOW",
     "PURR-USD",
     "SOFI",
     "VST",
     "ZETA"
   ],
-  "updatedAt": "2026-12-07T23:17:35+00:00"
+  "updatedAt": "2026-12-15T07:14:45+00:00"
 }
