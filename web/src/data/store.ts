@@ -163,6 +163,14 @@ export const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string | undef
 const SUPABASE_ANON = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined)?.trim() || undefined;
 export const supabase: SupabaseClient | null = SUPABASE_URL && SUPABASE_ANON ? createClient(SUPABASE_URL, SUPABASE_ANON) : null;
 
+/** Rejects if `p` hasn't settled in `ms`, so a stuck request shows an error instead of loading forever. */
+export function withTimeout<T>(p: Promise<T>, ms: number, what: string): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const t = setTimeout(() => reject(new Error(`${what} took longer than ${Math.round(ms / 1000)} seconds. Your network may be blocking the database (supabase.co): try another network, such as your phone's mobile data`)), ms);
+    p.then((v) => (clearTimeout(t), resolve(v)), (e) => (clearTimeout(t), reject(e)));
+  });
+}
+
 function check<T>(r: { data: T; error: { message: string } | null }): T {
   if (r.error) throw new Error(r.error.message);
   return r.data;
@@ -173,7 +181,7 @@ export class SupabaseStore implements DataStore {
   constructor(private db: SupabaseClient) {}
   async load(): Promise<AppData> {
     const d = this.db;
-    const [tx, wl, ins, val, notes, journal, ev, alerts, market, ref, dec] = await Promise.all([
+    const [tx, wl, ins, val, notes, journal, ev, alerts, market, ref, dec] = await withTimeout(Promise.all([
       d.from("transactions").select("*").order("trade_date"),
       d.from("watchlist").select("symbol"),
       d.from("instruments").select("*"),
@@ -185,7 +193,7 @@ export class SupabaseStore implements DataStore {
       d.from("market_data").select("symbol,data"),
       d.from("reference_data").select("key,data,updated_at"),
       d.from("decisions").select("*").order("decision_date", { ascending: false }),
-    ]);
+    ]), 45000, "Loading your data from Supabase");
     const num = (x: unknown) => (x == null ? x : Number(x));
     // Tables added after the first setup: if the SQL update hasn't been run yet, keep working without them.
     const missingTables: string[] = [];

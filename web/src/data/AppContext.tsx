@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import type { Session } from "@supabase/supabase-js";
-import { LocalStore, SupabaseStore, supabase, uid, type AppData, type DataStore } from "./store";
+import { LocalStore, SupabaseStore, supabase, uid, withTimeout, type AppData, type DataStore } from "./store";
 import { computeHoldings, totals, type Holding } from "../lib/portfolio";
 import { claudeCase, valueSymbol, type SimpleTarget, type Valuation } from "../lib/valuation";
 import type { Transaction } from "../lib/types";
@@ -36,10 +36,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     if (!supabase) return;
-    supabase.auth.getSession().then(({ data }) => {
-      setSession(data.session);
-      setAuthReady(true);
-    });
+    withTimeout(supabase.auth.getSession(), 20000, "Checking your sign-in")
+      .then(({ data }) => setSession(data.session))
+      .catch((e) => setError(e instanceof Error ? e.message : String(e)))
+      .finally(() => setAuthReady(true));
     const { data: sub } = supabase.auth.onAuthStateChange((_e, s) => setSession(s));
     return () => sub.subscription.unsubscribe();
   }, []);
