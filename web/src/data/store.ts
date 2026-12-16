@@ -161,17 +161,12 @@ export class LocalStore implements DataStore {
 export const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim() || undefined;
 // Trim: values pasted into GitHub settings often carry a trailing newline, which breaks HTTP headers.
 const SUPABASE_ANON = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined)?.trim() || undefined;
-// Single-user app: skip the cross-tab browser lock around the sign-in token. In some browsers that lock is never
-// released (e.g. after the tab sleeps while the token is being refreshed), and every database request then waits
-// forever, leaving the page stuck on "Loading…".
-const noLock = async <R>(_name: string, _timeout: number, fn: () => Promise<R>): Promise<R> => fn();
-export const supabase: SupabaseClient | null =
-  SUPABASE_URL && SUPABASE_ANON ? createClient(SUPABASE_URL, SUPABASE_ANON, { auth: { lock: noLock } }) : null;
+export const supabase: SupabaseClient | null = SUPABASE_URL && SUPABASE_ANON ? createClient(SUPABASE_URL, SUPABASE_ANON) : null;
 
 /** Rejects if `p` hasn't settled in `ms`, so a stuck request shows an error instead of loading forever. */
 export function withTimeout<T>(p: Promise<T>, ms: number, what: string): Promise<T> {
   return new Promise<T>((resolve, reject) => {
-    const t = setTimeout(() => reject(new Error(`${what} took longer than ${Math.round(ms / 1000)} seconds`)), ms);
+    const t = setTimeout(() => reject(new Error(`${what} took longer than ${Math.round(ms / 1000)} seconds. Your network may be blocking the database (supabase.co): try another network, such as your phone's mobile data`)), ms);
     p.then((v) => (clearTimeout(t), resolve(v)), (e) => (clearTimeout(t), reject(e)));
   });
 }
