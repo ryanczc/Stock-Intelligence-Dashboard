@@ -15,7 +15,7 @@ import Login from "./pages/Login";
 import { SymbolSearch } from "./components/SymbolSearch";
 
 export default function App() {
-  const { store, session, authReady, data, error } = useApp();
+  const { store, session, authReady, data, error, reload } = useApp();
   if (store.mode === "supabase" && authReady && !session) return <Login />;
   return (
     <>
@@ -46,7 +46,19 @@ export default function App() {
         )}
         {error && <div className="banner err small">Something went wrong: {error}{supabase && " (check that your Google email is in the app_owner table)."}</div>}
         {!data ? (
-          <div className="empty">Loading…</div>
+          <div className="empty">
+            {error ? (
+              <>
+                <p>Your data didn't load.</p>
+                <button className="primary" onClick={() => reload()}>Try again</button>{" "}
+                {supabase && (
+                  <button onClick={() => supabase!.auth.signOut().finally(() => window.location.reload())}>Sign out and sign in again</button>
+                )}
+              </>
+            ) : (
+              "Loading…"
+            )}
+          </div>
         ) : (
           <Routes>
             <Route path="/" element={<Dashboard />} />
