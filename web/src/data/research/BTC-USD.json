@@ -1,0 +1,65 @@
+{
+  "symbol": "BTC-USD",
+  "asOf": "2026-12-20",
+  "summary": "Bitcoin: the largest crypto asset. Fell from ~$86k in early October 2026 to ~$41k on 5-6 Dec after a quantum-security scare, then recovered to ~$47-51k after the Fed meeting. Corporate treasuries (Strategy 853,000 BTC) and ETFs are large holders.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Bitcoin is a scarce digital store of value whose price is driven by liquidity, ETF and treasury-company demand, and risk appetite. After a ~30% fall from October, sentiment is weak; there is no cash flow to anchor value, so size it as a speculative position.",
+    "bull": [
+      "Fixed supply; ETFs and companies hold a growing share",
+      "Washouts of leveraged buyers have historically preceded recoveries"
+    ],
+    "bear": [
+      "Fell below $50k on 4 Dec for the first time since 2024; ~50% down in 2026",
+      "Quantum-computing fears now move the price; a migration to new signatures will take years",
+      "Fed expected to raise rates on 9 Dec; ETF outflows (-$1.8B in the week to 4 Dec)",
+      "Treasury companies (Strategy etc.) are under water and could become sellers"
+    ],
+    "watch": [
+      "Whether bitcoin can get back above ~$51.6k (average holder cost)",
+      "Spot ETF flows",
+      "Credible quantum news vs rumours",
+      "Strategy mNAV and funding"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "Price of bitcoin 17 Dec 2026 (Fortune)",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/"
+    },
+    {
+      "title": "Crypto market 16 Dec 2026: bitcoin at $43,800, BitMine buyback",
+      "url": "https://coinstats.app/news/fb0c25d4c2f21fedc27eb311b6a076316ab3fc8539f6d41eb82b2fcb6990cae7_Crypto-market-December-16-2026-Bitcoin-at-43800-Christmas-rally-thesis-BitMine-allclear/"
+    },
+    {
+      "title": "Strive buys 758 BTC; ETF inflows end six-week outflow streak (7 Dec 2026)",
+      "url": "https://theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115"
+    },
+    {
+      "title": "Fed hikes to 4.00-4.25% and projects more hikes in 2027 (9 Dec 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "Thesis update. Bitcoin fell to ~$43.4k on 16 Dec (fear-and-greed index 5-6), then bounced to ~$46-47k by 19 Dec with the 17 Dec stock rally. US spot ETFs had ~$1.15B of outflows over six sessions to 17 Dec, reversing the prior week's inflows. Fed speakers lean to more 2027 hikes (headwind). Strategy bought only 500 BTC."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Thesis update. Bitcoin rebounded from ~$41k (5-6 Dec) to ~$50-51k on 9 Dec, then settled ~$46-48k. US bitcoin ETFs took in ~$570-630M, ending a six-week outflow streak. The Fed hiked to 4.00-4.25% on 9 Dec and signalled more hikes in 2027 (a headwind). CryptoQuant's realised price (~$51.6k, average holder cost) is now overhead resistance. TD Cowen cut its 2027 forecast to $104k."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "Thesis update. Bitcoin fell ~16% on 4-5 Dec to ~$42-44k (lowest since 2024) after an unverified claim that OpenAI had broken 'most cryptography' (an OpenAI scientist denied it); $3.6B of liquidations, US bitcoin ETFs -$1.8B on the week, Fed hike priced for 9 Dec."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

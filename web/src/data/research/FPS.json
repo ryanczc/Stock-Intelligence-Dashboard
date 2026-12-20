@@ -1,6 +1,6 @@
 {
   "symbol": "FPS",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-20",
   "summary": "Forgent Power Solutions: US maker of electrical distribution gear (switchgear, transformers) for data centres and utilities. FY26 (Jun) revenue $1.42B, +89%; FY27 guide $2.4-2.6B (+76%); backlog $3.0B (+256%); capacity to ~$5.8B after 2027 expansion.",
   "base": {
     "growthHigh": 0.32,
@@ -46,11 +46,43 @@
   },
   "sources": [
     {
+      "title": "Fed's Hammack expects a few more hikes in 2027; 10-year 4.97% (17 Dec 2026)",
+      "url": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows"
+    },
+    {
+      "title": "S&P 500 nears one of its best days of the year as Nvidia and AI stocks rally (17 Dec 2026)",
+      "url": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally"
+    },
+    {
+      "title": "Fed hikes to 4.00-4.25% and projects more hikes in 2027 (9 Dec 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+    },
+    {
+      "title": "Forgent Power (FPS) suddenly surged double digits (Yahoo Finance, 1 Dec 2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/forgent-power-fps-suddenly-surged-015411914.html"
+    },
+    {
       "title": "Forgent FY2026 results",
       "url": "https://finviz.com/news/391939/forgent-reports-record-fourth-quarter-and-full-year-2026-results-exceeds-high-end-of-guidance-and-enters-fiscal-2027-with-all-time-high-backlog"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No material change. No new company news found this week. Market backdrop: stocks fell early in the week (Dow -1.6% on 15 Dec), then had their best day in three weeks on 17 Dec as AI and chip stocks rallied (S&P ~+3%, Nasdaq ~+3.7%). Most Fed speakers now lean towards more hikes in 2027; the US 10-year yield is ~4.97%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change. No new company news found this week. Market backdrop: the Fed raised rates 0.25% to 4.00-4.25% on 9 Dec and signalled more hikes in 2027; the US 10-year yield eased to ~4.95%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change. Shares rebounded ~12% to $23.16 on 1 Dec after a November low; fiscal Q1 2027 revenue +69% to $478.6M and net income $55M already reflected. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. No new filings since the FY26 results; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

@@ -1,0 +1,55 @@
+{
+  "symbol": "PENDLE-USD",
+  "asOf": "2026-12-20",
+  "summary": "Pendle: DeFi protocol for trading fixed and variable yield (PT/YT tokens). Launched fixed-term USDe markets (Nov 2026) and tokenized-stock looping; ~$5M of buybacks in 2026 paid to sPENDLE stakers. Token ~$1.2, down ~38% in 30 days.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Pendle is the leading on-chain market for fixed yield. Revenue rises with DeFi yields and stablecoin activity; up to 80% of retained revenue funds buybacks. Value depends on DeFi activity recovering.",
+    "bull": [
+      "Market leader in on-chain fixed income",
+      "Buybacks ~4x token emissions",
+      "New markets: fixed-term USDe, tokenized stocks"
+    ],
+    "bear": [
+      "DeFi yields and TVL fall in crypto downturns",
+      "Heavy reliance on Ethena (USDe) markets"
+    ],
+    "watch": [
+      "TVL and protocol revenue",
+      "Buyback size vs emissions",
+      "Growth of new fixed-term markets"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CoinMarketCap Pendle latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/pendle/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No material change to the thesis. Q4 buybacks were ~7x token emissions even though fees fell ~17%; new ONyc reinsurance-yield market (14 Dec). Risk: a USD3-linked market faces redemption delays (15 Dec). Price ~$0.94. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change to the thesis. Product news: fixed-term USDe credit market with Ethena on Base (10 Dec), new Boros ETH funding-rate market (10 Dec), and new withdrawal safety limits (9 Dec). Price ~$0.93, down ~17% in a week."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change to the thesis. Fell with the whole crypto market on 4-5 Dec (bitcoin -16% to ~$43k, Fear & Greed index 9), so the price is lower; no project-specific news found."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

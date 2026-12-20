@@ -1,0 +1,62 @@
+{
+  "symbol": "KNTQ-USD",
+  "asOf": "2026-12-20",
+  "summary": "Kinetiq (KNTQ): largest liquid-staking protocol on Hyperliquid, expanding into launching exchanges (Elysium mainnet 9 Nov 2026). Listed on KuCoin 27 Nov; token ~$0.20.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Kinetiq is a bet on Hyperliquid's ecosystem growing: staked HYPE and exchange-building infrastructure. Value depends on fees reaching token holders and on HYPE, which is ~40% off its peak.",
+    "bull": [
+      "Elysium mainnet live; >$300M volume in first weeks",
+      "Tesera pledged 30% of fees to weekly KNTQ buybacks"
+    ],
+    "bear": [
+      "Tied to HYPE price and Hyperliquid activity",
+      "Token unlocks and earlier airdrop selling"
+    ],
+    "watch": [
+      "Protocol fees and buybacks",
+      "HYPE price",
+      "Exchange launches on Kinetiq"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CoinMarketCap Hyperliquid latest updates: Grayscale sees $1.5B 2027 earnings (18 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/hyperliquid/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/kinetiq/latest-updates/"
+    },
+    {
+      "title": "Bitcoin climbs back above $51,000 (9 Dec 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No material change to the thesis. No project news found. HYPE ~$66 (19 Dec), roughly flat on the week. Grayscale raised its 2027 Hyperliquid earnings estimate to $1.5B (from $1B); US spot HYPE ETFs took in $9.7M in the week to 18 Dec. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change to the thesis. No project news found; ~$0.176 (12 Dec). Hyperliquid had record fees ($39M) and volume in the week to 6 Dec, which helps Kinetiq's staking business, but HYPE fell ~10%. Crypto backdrop: bitcoin recovered from ~$41k (5-6 Dec) to ~$47-51k after the Fed meeting, with US bitcoin ETFs back to net inflows."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change to the thesis. Fell with the whole crypto market on 4-5 Dec (bitcoin -16% to ~$43k, Fear & Greed index 9), so the price is lower; no project-specific news found."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "symbol": "C38U.SI",
+  "asOf": "2026-12-20",
+  "summary": "CapitaLand Integrated Commercial Trust: Singapore's largest REIT (malls and offices). 1H 2026 DPU 6.02 cents (+7.1%), occupancy 95.6%, rent reversions +4% retail and +6.5% office, gearing 37.4%, cost of debt 2.9%. Bought Paragon (S$3.9B) in July; selling Asia Square Tower 2.",
+  "base": {
+    "growthHigh": 0.03,
+    "stableGrowth": 0.02
+  },
+  "bear": {
+    "growthHigh": 0.01
+  },
+  "bull": {
+    "growthHigh": 0.045
+  },
+  "exitMetric": "pffo",
+  "exitMultiple": 19,
+  "rationale": {
+    "growthHigh": "1H 2026 DPU +7.1% helped by Paragon and lower rates, but units grew 5.8%; ~3% a year is realistic for prime Singapore retail/office.",
+    "stableGrowth": "Around long-run Singapore inflation.",
+    "exitMultiple": "19x distributable income (~5.3% yield) vs ~21x today (4.8% yield at S$2.51)."
+  },
+  "thesis": {
+    "text": "CICT is a steady, low-growth income stock: prime Singapore malls and offices with rising rents and cheap, mostly fixed-rate debt. Returns come mainly from a ~5% yield plus low single-digit DPU growth.",
+    "bull": [
+      "Rent reversions positive in both retail (+4%) and office (+6.5%)",
+      "Cost of debt 2.9%, 78% fixed; A3/A- ratings",
+      "Paragon acquisition adds prime Orchard Road income"
+    ],
+    "bear": [
+      "Units issued for Paragon dilute per-unit growth (units +5.8%)",
+      "Higher Singapore interest rates would raise funding costs and cap valuations",
+      "Office demand softness (office occupancy 94.4%)"
+    ],
+    "watch": [
+      "DPU growth each half-year",
+      "Use of Asia Square Tower 2 sale proceeds (~S$2.45B)",
+      "Aggregate leverage and cost of debt"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CICT near a 52-week low with no bad news from the company (4 Dec 2026)",
+      "url": "https://littlebigreddot.com/cict-52-week-low-buy-in-stages/"
+    },
+    {
+      "title": "Fed's Hammack expects a few more hikes in 2027; 10-year 4.97% (17 Dec 2026)",
+      "url": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows"
+    },
+    {
+      "title": "S&P 500 nears one of its best days of the year as Nvidia and AI stocks rally (17 Dec 2026)",
+      "url": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally"
+    },
+    {
+      "title": "Fed hikes to 4.00-4.25% and projects more hikes in 2027 (9 Dec 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+    },
+    {
+      "title": "The Close, Friday 4 Dec 2026 (10-year yield 5.01%, Fed hike priced for 9 Dec)",
+      "url": "https://theweekendspread.substack.com/p/the-close-friday-december-4-2026"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No change to inputs. No new company news. Units near the S$2.16 52-week low (2 Dec), ~5.3% trailing yield; gearing 39.7% at 30 Sep. Higher global yields keep pressure on REIT prices. Market backdrop: stocks fell early in the week (Dow -1.6% on 15 Dec), then had their best day in three weeks on 17 Dec as AI and chip stocks rallied (S&P ~+3%, Nasdaq ~+3.7%). Most Fed speakers now lean towards more hikes in 2027; the US 10-year yield is ~4.97%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change. No new company news found this week. Market backdrop: the Fed raised rates 0.25% to 4.00-4.25% on 9 Dec and signalled more hikes in 2027; the US 10-year yield eased to ~4.95%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change. No new company news found this week. Market backdrop: US 10-year yield ~5.0% and a Fed rate hike priced for 9 Dec; Nasdaq -2.4% on 4 Dec. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}
