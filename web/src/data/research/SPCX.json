@@ -1,0 +1,89 @@
+{
+  "symbol": "SPCX",
+  "asOf": "2026-12-20",
+  "summary": "SpaceX (listed June 2026 at $135; ~$138 on 2 Dec): rockets, Starlink and an AI segment (xAI). Q3 2026 revenue $14.6B (+161%): AI $7.6B, Starlink $5.2B (45% operating margin), rockets $1.8B. Group operating margin ~19%. Capex is enormous ($83-88B for 2026, 84% on AI), so free cash flow is about -$35B over nine months; $89.9B cash vs $38.8B debt. Q1 2027 revenue guide $33-37B.",
+  "base": {
+    "growthHigh": 0.5,
+    "targetMargin": 0.25,
+    "marginConvergenceYear": 5,
+    "salesToCapital": 0.8,
+    "waccInitial": 0.1,
+    "failureProbability": 0.03
+  },
+  "bear": {
+    "growthHigh": 0.3,
+    "targetMargin": 0.17
+  },
+  "bull": {
+    "growthHigh": 0.65,
+    "targetMargin": 0.3
+  },
+  "exitMetric": "pe",
+  "exitMultiple": 30,
+  "rationale": {
+    "growthHigh": "TTM revenue ~$32B, Q3 2026 $14.6B (+161%) and Q1 2027 guide $33-37B a quarter; ~50% a year over 5 years allows for a sharp slowdown after 2027.",
+    "targetMargin": "Q3 2026 operating margin ~19% (Starlink 45%, AI ~6%, rockets ~0%); 25% assumes AI margins improve but stay below Starlink's.",
+    "marginConvergenceYear": "AI depreciation weighs for several years.",
+    "salesToCapital": "Very capital-heavy: 2026 capex $83-88B vs ~$40-50B of revenue; 0.8 is generous to today's spending.",
+    "waccInitial": "Above-average risk: young listing, heavy capex, bonds yielding over 8%.",
+    "failureProbability": "Low but not zero given the leverage to AI demand.",
+    "exitMultiple": "30x year-5 earnings: still fast-growing in year 5, in line with large AI-infrastructure names."
+  },
+  "thesis": {
+    "text": "SpaceX is three businesses: a profitable Starlink monopoly, a launch business funding Starship, and a fast-growing but very capital-hungry AI business. The valuation (~$1.9T) depends on the AI segment earning a real return on hundreds of billions of capex.",
+    "bull": [
+      "Starlink: +69% revenue, 45% operating margin",
+      "AI revenue +830% y/y; Q1 2027 revenue guide $33-37B (a quarter)",
+      "Starship now orbital; weekly flights targeted for 1H 2027",
+      "$89.9B cash"
+    ],
+    "bear": [
+      "Capex $83-88B in 2026 and rising; free cash flow deeply negative",
+      "Sold $32B of bonds above 8% to buy AI chips (Nov 2026)",
+      "Lock-up expiry 8 Dec 2026: up to ~798M shares can be sold; more releases through June 2027 (Musk's 6.4B)",
+      "Fell back below the $135 IPO price in November"
+    ],
+    "watch": [
+      "Q4 results (early 2027): AI revenue vs capex",
+      "December revenue vs the $100B annual run-rate goal",
+      "Starship Flight 15",
+      "Musk lock-up end 12 Jun 2027"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SpaceX stock (SPCX) falls 1.4% to $147.21 (16 Dec 2026)",
+      "url": "https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-17-2026/"
+    },
+    {
+      "title": "Fed's Hammack expects a few more hikes in 2027; 10-year 4.97% (17 Dec 2026)",
+      "url": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows"
+    },
+    {
+      "title": "S&P 500 nears one of its best days of the year as Nvidia and AI stocks rally (17 Dec 2026)",
+      "url": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally"
+    },
+    {
+      "title": "SpaceX's 180-day lock-up ends days after Tesla merger talks died (8 Dec 2026)",
+      "url": "https://www.tikr.com/blog/spacexs-180-day-lockup-ends-102-billion-of-stock-can-trade-tomorrow-days-after-tesla-merger-talks-died"
+    },
+    {
+      "title": "SPCX lock-up expiry: stock trades in the green (9 Dec 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-lock-up-expiry-stock-trades-in-the-green-so-far-but-analysts-warn-of-volatility/cZoBRQeRJJP"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No change to inputs. FAA cleared the next Starship flight (15 Dec). Shares ~$147 on 16 Dec, up from ~$128 on 7 Dec and above the $135 IPO price. Reminder: Q4 capex guided at $35-40B, so free cash flow stays negative; Q1 2027 revenue guide $33-37B. Market backdrop: stocks fell early in the week (Dow -1.6% on 15 Dec), then had their best day in three weeks on 17 Dec as AI and chip stocks rallied (S&P ~+3%, Nasdaq ~+3.7%). Most Fed speakers now lean towards more hikes in 2027; the US 10-year yield is ~4.97%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No change to inputs. Two events: (1) Tesla and SpaceX ended merger talks on 7 Dec after failing to agree on valuation; (2) the last standard lock-up (~798M shares, ~6% of shares) ended 8 Dec and the stock traded higher, not lower. SPCX was $128.20 on 7 Dec, below the $135 IPO price; consensus 2027 EPS rose to $3.13 from $2.50 in late October. Musk's own shares stay locked until 12 Jun 2027. Q4 capex guided at $35-40B."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}

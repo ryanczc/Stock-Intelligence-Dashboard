@@ -1,0 +1,85 @@
+{
+  "symbol": "ZETA",
+  "asOf": "2026-12-20",
+  "summary": "Zeta Global: AI marketing cloud built on its own consumer data. Q3 2026 revenue $492.7M (+46%, +30% organic), adjusted EBITDA margin 24.6%, GAAP net income $38.3M. Bought Tealium (closed 8 Dec, ~$170M revenue) partly in stock. First 2027 guide: revenue $2.39B (~+19% organic), adjusted EBITDA $565M, FCF $371M; new $400M buyback.",
+  "base": {
+    "growthHigh": 0.19,
+    "targetMargin": 0.17,
+    "marginConvergenceYear": 5,
+    "salesToCapital": 2.5,
+    "failureProbability": 0.02
+  },
+  "bear": {
+    "growthHigh": 0.12,
+    "targetMargin": 0.12
+  },
+  "bull": {
+    "growthHigh": 0.25,
+    "targetMargin": 0.22
+  },
+  "exitMetric": "pe",
+  "exitMultiple": 28,
+  "rationale": {
+    "growthHigh": "2026 guide +42% (27% organic); management points to ~20%+ organic growth to start 2027; 19% average over 5 years.",
+    "targetMargin": "Q3 2026 GAAP operating margin ~9% (adjusted EBITDA 24.6%); 17% as stock pay falls relative to revenue.",
+    "marginConvergenceYear": "Steady expansion.",
+    "salesToCapital": "Software; reinvestment mostly acquisitions.",
+    "failureProbability": "Profitable and cash-generative; small risk from leverage to ad budgets.",
+    "exitMultiple": "28x year-5 earnings for mid-teens growth then."
+  },
+  "thesis": {
+    "text": "Zeta keeps beating and raising (21 quarters in a row) and has turned GAAP-profitable, but much of 2026 growth is from acquisitions and stock-based pay is high. A fair price needs ~20% organic growth to continue.",
+    "bull": [
+      "21st straight beat-and-raise; organic growth 30% in Q3 2026",
+      "GAAP profitable; FCF margin 16.5%",
+      "Athena AI agent driving adoption"
+    ],
+    "bear": [
+      "Growth flattered by Marigold and political revenue",
+      "Net dilution ~3-4% a year",
+      "Marketing budgets are cyclical if the US economy slows"
+    ],
+    "watch": [
+      "2027 organic growth vs ~19% guide (ex-Tealium)",
+      "FCF vs $371M 2027 guide",
+      "Dilution from Tealium shares vs new $400M buyback",
+      "Integration of Marigold and Tealium"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Zeta Global announces $400 million stock repurchase program (16 Dec 2026)",
+      "url": "https://finviz.com/news/434421/zeta-global-announces-400-million-stock-repurchase-program"
+    },
+    {
+      "title": "Zeta Global to acquire Tealium; initial 2027 guidance (2 Dec 2026)",
+      "url": "https://finviz.com/news/429374/zeta-global-to-acquire-tealium-strengthening-its-intelligent-ai-infrastructure-and-advancing-enterprise-data-sovereignty-for-the-agentic-era"
+    },
+    {
+      "title": "Fed's Hammack expects a few more hikes in 2027; 10-year 4.97% (17 Dec 2026)",
+      "url": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows"
+    },
+    {
+      "title": "S&P 500 nears one of its best days of the year as Nvidia and AI stocks rally (17 Dec 2026)",
+      "url": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally"
+    },
+    {
+      "title": "Fed hikes to 4.00-4.25% and projects more hikes in 2027 (9 Dec 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No change to inputs, but two items missed last week: (1) Zeta bought Tealium (customer-data platform, ~$170M of mostly recurring revenue) for $525M upfront ($175M cash + $350M in new Zeta shares) plus up to $200M of earn-out stock; closed 8 Dec. (2) First 2027 guide: revenue $2.39B (+28%, ~+19% excluding Tealium), adjusted EBITDA $565M, free cash flow $371M. New $400M buyback to end-2028 (16 Dec). The 19% base growth already matches the organic outlook. Market backdrop: stocks fell early in the week (Dow -1.6% on 15 Dec), then had their best day in three weeks on 17 Dec as AI and chip stocks rallied (S&P ~+3%, Nasdaq ~+3.7%). Most Fed speakers now lean towards more hikes in 2027; the US 10-year yield is ~4.97%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change. No new company news found this week. Market backdrop: the Fed raised rates 0.25% to 4.00-4.25% on 9 Dec and signalled more hikes in 2027; the US 10-year yield eased to ~4.95%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "First Claude base case and thesis."
+    }
+  ]
+}

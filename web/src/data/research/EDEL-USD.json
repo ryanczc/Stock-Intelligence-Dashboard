@@ -1,0 +1,57 @@
+{
+  "symbol": "EDEL-USD",
+  "asOf": "2026-12-20",
+  "summary": "Edel Finance (EDEL): on-chain lending and borrowing for tokenized stocks; launched Nov 2025. EDEL is a governance/incentive token with no claim on stocks or the company. At launch, Bubblemaps alleged ~30% of supply was sniped by linked wallets; the team disputed it.",
+  "noDcf": true,
+  "thesis": {
+    "text": "EDEL is an early, small token in tokenized-stock lending. The launch allegations and concentrated holdings are a governance risk.",
+    "bull": [
+      "Tokenized-stock lending is a growing niche"
+    ],
+    "bear": [
+      "Launch sniping allegation (~30% of supply, Nov 2025)",
+      "Token gives no claim on revenue",
+      "Team tokens vesting"
+    ],
+    "watch": [
+      "Product usage (loans outstanding)",
+      "Large holder wallet moves"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/edel/latest-updates/"
+    },
+    {
+      "title": "Bitcoin climbs back above $51,000 (9 Dec 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+    },
+    {
+      "title": "Edel Finance wallets snipe 30% of token (Cointelegraph)",
+      "url": "https://cointelegraph.com/news/edel-finance-wallets-snipe-30-token-11m-bubblemaps?rand=6792"
+    },
+    {
+      "title": "What is Edel (EDEL)? (CoinMarketCap)",
+      "url": "https://coinmarketcap.com/cmc-ai/edel/what-is/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No material change to the thesis. No project news found. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change to the thesis. No project news found; ~$0.006-0.007, very volatile. Crypto backdrop: bitcoin recovered from ~$41k (5-6 Dec) to ~$47-51k after the Fed meeting, with US bitcoin ETFs back to net inflows."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

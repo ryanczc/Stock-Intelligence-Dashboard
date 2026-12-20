@@ -1,6 +1,6 @@
 {
   "symbol": "SOFI",
-  "asOf": "2026-11-22",
+  "asOf": "2026-12-20",
   "summary": "Digital bank (lending, deposits, Galileo tech platform). Q3 2026 revenue +44%, 17.1M members. FY26 guide: ~$840M net income; 2027 guide: ~$6.4B revenue and ~$1.28B net income (20% margin), adjusted EPS ~$0.90.",
   "base": {
     "roeCurrent": 0.12,
@@ -44,11 +44,43 @@
   },
   "sources": [
     {
-      "title": "SoFi Q3 2026 earnings release",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001818874/000181887426000065/a2026q3earningsrelease.htm"
+      "title": "SoFi CEO: positioned for two more rate hikes (Tikr, updated 15 Dec 2026)",
+      "url": "https://www.tikr.com/blog/sofi-ceo-positioned-for-two-more-rate-hikes-the-stock-has-lost-52-in-2026"
+    },
+    {
+      "title": "Fed's Hammack expects a few more hikes in 2027; 10-year 4.97% (17 Dec 2026)",
+      "url": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows"
+    },
+    {
+      "title": "S&P 500 nears one of its best days of the year as Nvidia and AI stocks rally (17 Dec 2026)",
+      "url": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally"
+    },
+    {
+      "title": "Fed hikes to 4.00-4.25% and projects more hikes in 2027 (9 Dec 2026)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-unanimously-hikes-rates-as-elevated-inflation-leads-to-projections-of-additional-hikes-in-2027/cN5k3JBR9DP"
+    },
+    {
+      "title": "SoFi falls 25.5% in 30 days: record results meet a rising-rate market (Tickeron)",
+      "url": "https://tickeron.com/blogs/sofi-technologies-sofi-falls-25-5-in-30-days-record-results-meet-a-rising-rate-market-54639/"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No change to inputs. No new company news; insiders filed to sell ~$1.55M of stock. Fed speakers leaning to more hikes in 2027 matches SoFi's 2027 outlook, which already assumes two hikes. Market backdrop: stocks fell early in the week (Dow -1.6% on 15 Dec), then had their best day in three weeks on 17 Dec as AI and chip stocks rallied (S&P ~+3%, Nasdaq ~+3.7%). Most Fed speakers now lean towards more hikes in 2027; the US 10-year yield is ~4.97%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No change to inputs. The Fed hiked on 9 Dec (to 4.00-4.25%) and projects more in 2027. SoFi's 2027 outlook (~$6.4B revenue, ~$0.90 EPS) already assumes two hikes next year, so this is not a guidance break. Stock $13.08 on 8 Dec, down ~52% in 2026 and near its $11.95 52-week low."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No change to inputs. Shares are down ~25% in 30 days despite record results, as rates rise (US 10-year ~5.0%, Fed hike priced for 9 Dec) and the weak November jobs report hit lenders. Higher rates are a risk to loan demand and credit, not yet seen in results."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q3 2026 beat-and-raise and 2027 outlook already reflected; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."

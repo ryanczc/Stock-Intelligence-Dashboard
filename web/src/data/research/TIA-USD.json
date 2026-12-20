@@ -1,0 +1,59 @@
+{
+  "symbol": "TIA-USD",
+  "asOf": "2026-12-20",
+  "summary": "Celestia: a data-availability network that other blockchains (rollups) pay to post data. ~$0.23 on 5 Dec after a ~22% one-day fall. Recent news is roadmap only (post-quantum signatures); Axelar is voting on dropping its Celestia integration.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Celestia's idea (cheap data for rollups) works, but fees paid to the network are small relative to token issuance and the price has collapsed. Hold only as a high-risk bet on rollup growth.",
+    "bull": [
+      "First mover in modular data availability",
+      "Security roadmap (post-quantum)"
+    ],
+    "bear": [
+      "Low fee revenue vs inflation",
+      "Competition from Ethereum blobs and others",
+      "Axelar may drop the integration (Proposal 514)"
+    ],
+    "watch": [
+      "Data fees paid",
+      "Rollups using Celestia",
+      "Axelar vote"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CoinMarketCap Celestia latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/celestia/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/celestia/latest-updates"
+    },
+    {
+      "title": "Bitcoin climbs back above $51,000 (9 Dec 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No material change to the thesis. Axelar is ending its bridge to Celestia (users must move bridged assets by 14 Jan 2027; native TIA unaffected). Price ~$0.25. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change to the thesis. Celestia is speeding up its post-quantum security plan (10 Dec), timing unclear. Price ~$0.23, down ~43% in 30 days. Crypto backdrop: bitcoin recovered from ~$41k (5-6 Dec) to ~$47-51k after the Fed meeting, with US bitcoin ETFs back to net inflows."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

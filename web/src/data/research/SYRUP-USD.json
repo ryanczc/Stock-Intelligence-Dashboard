@@ -1,0 +1,59 @@
+{
+  "symbol": "SYRUP-USD",
+  "asOf": "2026-12-20",
+  "summary": "Maple Finance (SYRUP): on-chain lender to institutions (syrupUSDC). Q3 2026 revenue $4.4M (+5%), AUM $4.7B (+18%), but loans fell 9% QoQ. Co-founder/chair Joe Flanagan and COO Ryan O'Shea are leaving (Nov 2026). Token ~$0.07, down ~60% in 30 days.",
+  "noDcf": true,
+  "thesis": {
+    "text": "Maple grows by lending stablecoins against crypto collateral to institutions and buys back SYRUP with revenue. The November leadership split and a question over BTC collateral figures add governance risk on top of the crypto downturn.",
+    "bull": [
+      "Buybacks doubled in Sep 2026 (~1.37M SYRUP)",
+      "Target $10-15B AUM by end-2027"
+    ],
+    "bear": [
+      "Co-founder exit over strategy differences (12 Nov 2026)",
+      "Bitquery counted ~400 fewer BTC in collateral wallets than Maple reported (unexplained)",
+      "Loan book shrinking; token -62% YTD"
+    ],
+    "watch": [
+      "Explanation of the collateral gap",
+      "New chair and COO",
+      "AUM and loan book growth"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CoinMarketCap Maple latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/maple-finance/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "The Crypto Desk, 5 Dec 2026: bitcoin below $50k, quantum scare",
+      "url": "https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december"
+    },
+    {
+      "title": "Maple Finance co-founder and COO exit (Cointelegraph, 12 Nov 2026)",
+      "url": "https://cointelegraph.com/news/maple-finance-strategy-rift-co-founder-coo-exit"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-20",
+      "text": "No material change to the thesis. Maple's assets under management fell to $2.34B from a $4.96B August peak (16 Dec), though all 57 margin calls in the bitcoin drop were met with no liquidations. Price ~$0.069. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change to the thesis. A $20.5M repayment cut XRP-backed loan balances (9 Dec); fell with real-world-asset tokens on 11 Dec. Price ~$0.068, up ~4% in a week."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change to the thesis. Fell with the whole crypto market on 4-5 Dec (bitcoin -16% to ~$43k, Fear & Greed index 9), so the price is lower; no project-specific news found."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}
