@@ -1,0 +1,63 @@
+{
+  "symbol": "ASST",
+  "asOf": "2026-12-27",
+  "summary": "Strive (merged with Semler Scientific): a bitcoin treasury company. 44,350 BTC (18 Dec 2026); $422M cash; ~121.3M Class A and ~8.2M Class B shares; ~14.0M SATA and ~7.2M SATS preferred. Value it as BTC x price plus cash, minus preferred and debt, per share (mNAV).",
+  "noDcf": true,
+  "thesis": {
+    "text": "ASST is a smaller, leveraged bitcoin bet funded partly with preferred stock. With bitcoin at ~$43k, holdings are worth ~$1.9B, and the preferred dividends make the equity more sensitive to further falls.",
+    "bull": [
+      "43,452 BTC plus $462M cash gives a cushion for preferred dividends",
+      "Buys more bitcoin cheaply if it can issue stock above NAV"
+    ],
+    "bear": [
+      "Bitcoin fell to ~$43k on 5 Dec, below recent purchase prices",
+      "SATA/SATS preferred rank ahead of common shareholders",
+      "At-the-market share sales dilute holders when mNAV is near or below 1"
+    ],
+    "watch": [
+      "Weekly 8-K holdings updates",
+      "mNAV (share price vs BTC per share)",
+      "Cash vs preferred dividend needs"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Strive buys 40 bitcoin, holdings reach 44,350 BTC (Dec 2026)",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million"
+    },
+    {
+      "title": "Crypto market 26 Dec 2026: bitcoin at $49,300",
+      "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+      "title": "Strive (ASST) buys 99 bitcoin at $50,327; holdings 44,310 BTC (14 Dec 2026)",
+      "url": "https://bitcoinmagazine.com/news/strive-asst-buys-99-bitcoin-at-50327"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "Strive buys 758 BTC, becomes largest public holder after Strategy (7 Dec 2026)",
+      "url": "https://theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-27",
+      "text": "Thesis update (no DCF). Bought only 40 BTC in the week to 18 Dec (~$45,500 each); holdings 44,350 BTC. Cash $422M. Sold 500,000 shares for $4.7M (~$9.38 each); Class A shares now ~121.3M. Crypto backdrop: bitcoin rose ~5% over the week to ~$49,300 after briefly touching $50,000; US bitcoin ETFs were about flat (+$7.6M) in the week to 24 Dec, and the fear-and-greed index is 15 (still extreme fear)."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Thesis update (no DCF). Bought 768 BTC in the week to 11 Dec (latest 99 BTC at ~$50,300), taking holdings to 44,310 BTC (~$2.06B). Cash fell to $425M from $454M; raised $11.8M from at-the-market share sales. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Thesis update (no DCF). Bought 758 BTC (~$34.6M) in the week to 6 Dec, taking holdings to 44,210 BTC and passing Metaplanet (which may sell up to 15% of its BTC). Cash $454M (from $462M). Small at-the-market share and SATS preferred sales. TD Cowen cut its 2027 bitcoin forecast to $104k and lowered treasury-stock targets. No change to the approach."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

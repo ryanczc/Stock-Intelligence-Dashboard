@@ -1,0 +1,66 @@
+{
+  "symbol": "CARDS-USD",
+  "asOf": "2026-12-27",
+  "summary": "Collector Crypt (CARDS): Solana platform for tokenized trading cards (Pokemon) and randomized packs. Token ~$0.17, down ~46% in 30 days; ~44.6M tokens vest each month until July 2027.",
+  "noDcf": true,
+  "thesis": {
+    "text": "CARDS rides the collectibles boom on-chain, but platform revenue does not clearly flow to token holders and monthly unlocks add selling pressure. Treat as a high-risk speculative position.",
+    "bull": [
+      "Real platform usage (claimed >$1B volume)",
+      "New distribution: pack buying inside Trust Wallet (25 Nov 2026)"
+    ],
+    "bear": [
+      "No formal buyback or burn tied to revenue",
+      "~44.6M tokens unlock monthly to July 2027"
+    ],
+    "watch": [
+      "Any revenue-sharing, buyback or burn",
+      "Monthly unlocks",
+      "Platform volume"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Collector Crypt unlocks 59.29M CARDS (29 Nov 2026)",
+      "url": "https://www.tokenpost.com/news/investing/64439"
+    },
+    {
+      "title": "Crypto market 26 Dec 2026: bitcoin at $49,300",
+      "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/collector-crypt/latest-updates"
+    },
+    {
+      "title": "Bitcoin climbs back above $51,000 (9 Dec 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-27",
+      "text": "No new project news this week. One data point missed earlier: a late-November unlock was reported at 59.3M CARDS (6.7% of circulating supply), more than the ~44.6M a month noted in the summary; the sources differ. Crypto backdrop: bitcoin rose ~5% over the week to ~$49,300 after briefly touching $50,000; US bitcoin ETFs were about flat (+$7.6M) in the week to 24 Dec, and the fear-and-greed index is 15 (still extreme fear)."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "No material change to the thesis. No project news found. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change to the thesis. No project news found; ~$0.13 (6 Dec), down ~17% in a week. Crypto backdrop: bitcoin recovered from ~$41k (5-6 Dec) to ~$47-51k after the Fed meeting, with US bitcoin ETFs back to net inflows."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change to the thesis. Fell with the whole crypto market on 4-5 Dec (bitcoin -16% to ~$43k, Fear & Greed index 9), so the price is lower; no project-specific news found."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "First Claude thesis."
+    }
+  ]
+}

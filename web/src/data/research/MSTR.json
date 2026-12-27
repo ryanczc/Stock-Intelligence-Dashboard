@@ -1,19 +1,69 @@
 {
   "symbol": "MSTR",
-  "asOf": "2026-11-22",
-  "summary": "Strategy (MicroStrategy) is a bitcoin treasury company: almost all value is the bitcoin it holds minus debt and preferred stock. A revenue DCF doesn't capture this. Value it as bitcoin holdings x BTC price, minus debt and preferred, divided by diluted shares; then compare to the share price (mNAV).",
+  "asOf": "2026-12-27",
+  "summary": "Strategy is a bitcoin treasury company: 855,000 BTC (20 Dec 2026) at an average cost of ~$75,340 (~$64.4B in total), funded with stock and preferred stock. With bitcoin at ~$46-51k the holdings show a ~$21-24B paper loss. Removed from MSCI indexes on 1 Dec. Value it as BTC holdings x BTC price, minus debt and preferred, divided by diluted shares, and compare to the share price (mNAV ~1.1x).",
   "noDcf": true,
   "thesis": {
-    "text": "Strategy (MicroStrategy) is a bitcoin treasury company: almost all value is the bitcoin it holds minus debt and preferred stock. A revenue DCF doesn't capture this. Value it as bitcoin holdings x BTC price, minus debt and preferred, divided by diluted shares; then compare to the share price (mNAV).",
-    "bull": [],
-    "bear": [],
+    "text": "MSTR is a leveraged bet on bitcoin. While BTC trades below Strategy's $75k average cost and the stock trades near its holdings value, issuing new shares no longer adds bitcoin per share, so the flywheel stalls until BTC recovers.",
+    "bull": [
+      "Largest corporate BTC holder (850,849 BTC); $4.75B USD reserve covers preferred dividends",
+      "BTC recovery restores the premium and lets stock sales add BTC per share again"
+    ],
+    "bear": [
+      "BTC (~$43k on 5 Dec) is ~43% below Strategy's ~$75k average cost: ~$23-27B paper loss",
+      "Preferred dividends must now be paid from the USD reserve or by selling stock near NAV",
+      "MSCI moving to drop Strategy from its USA index, forcing index-fund selling",
+      "Quantum-computing scare is a new narrative risk for bitcoin itself"
+    ],
     "watch": [
       "Holdings per share vs share price (mNAV)",
-      "Debt and preferred stock issued"
+      "Common share sales used to buy back preferred (dilution)",
+      "USD Reserve ($3.66B) vs preferred dividend needs"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Strategy buys 1,500 BTC and repurchases $328M of STRC (21 Dec 2026)",
+      "url": "https://bitcointreasuries.net/news/strategy-buys-1500-bitcoin-and-repurchases-dollar328-million-of-strc"
+    },
+    {
+      "title": "Crypto market 26 Dec 2026: bitcoin at $49,300",
+      "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+      "title": "Strategy buys 500 more bitcoin, total 853,500; $307M STRC buyback (14 Dec 2026)",
+      "url": "https://cryptobriefing.com/strategy-buys-500-bitcoin-853500-total/"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "Strategy buys 500 BTC despite ~$24B unrealised loss (7 Dec 2026)",
+      "url": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-27",
+      "text": "Thesis update (no DCF). Week to 20 Dec: bought 1,500 BTC at ~$45,550 (holdings 855,000 BTC, average cost $75,340) and spent $328M buying back STRC preferred. It paid for this by selling 10.9M MSTR shares for $629.5M, about twice as many shares as the week before, so common holders are being diluted mainly to retire preferred stock. USD reserve $3.66B. Shares +7.5% midday on 24 Dec with bitcoin. Crypto backdrop: bitcoin rose ~5% over the week to ~$49,300 after briefly touching $50,000; US bitcoin ETFs were about flat (+$7.6M) in the week to 24 Dec, and the fear-and-greed index is 15 (still extreme fear)."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Thesis update (no DCF). Week to 13 Dec: bought only 500 BTC (~$24M) and again spent most of its share sales (~$365M from ~5.5M MSTR shares) on buying back STRC preferred ($307M for 3.34M shares). Raised its preferred buyback authorisation to $5B. Holdings 853,500 BTC; USD reserve $3.68B. Bought only ~5,500 BTC so far this quarter. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Thesis update (no DCF). MSCI removal took effect 1 Dec, as expected. Week to 6 Dec: bought only 500 BTC (~$24M at ~$48,300) and sold ~4.4M MSTR shares (~$320M), most of which (~$293M) went to buying back STRC preferred below par. That shrinks preferred dividends but dilutes common holders at an mNAV near 1x. Holdings 853,000 BTC, USD Reserve $3.7B. MSTR closed $64.40 on 4 Dec. Market backdrop: the Fed raised rates 0.25% to 4.00-4.25% on 9 Dec and signalled more hikes in 2027; the US 10-year yield eased to ~4.95%."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "Thesis update (no DCF). Bitcoin crashed to ~$42-44k on 4-5 Dec (quantum-security rumour, later denied; $3.6B of liquidations), far below Strategy's ~$75k average cost. Holdings 852,500 BTC; paper loss ~$23-27B; MSTR closed $64.40 on 4 Dec (-20% on the week), mNAV ~1.12."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Thesis update (no DCF). BTC fell below Strategy's $75,452 average cost (to ~$59-65k); holdings 850,849 BTC; MSCI moving to remove MSTR from its USA index; buying slowed to ~$33M/week while $228M went to STRC preferred buybacks."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."
