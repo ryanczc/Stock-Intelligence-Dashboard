@@ -1,0 +1,62 @@
+{
+  "symbol": "AIOZ-USD",
+  "asOf": "2026-12-27",
+  "summary": "AIOZ Network: decentralised storage, video streaming and AI compute network. ~$0.06, down ~33% in 30 days (to 4 Dec). Security hard fork scheduled 17 Nov; a 5% inflation rate starts 25 Dec 2026.",
+  "noDcf": true,
+  "thesis": {
+    "text": "AIOZ is a small DePIN (decentralised infrastructure) token. New 5% inflation from 25 Dec adds supply, so it needs real usage growth to hold value.",
+    "bull": [
+      "Working storage and streaming products",
+      "AI compute angle"
+    ],
+    "bear": [
+      "5% inflation from 25 Dec 2026",
+      "Down ~33% in 30 days",
+      "Small and illiquid"
+    ],
+    "watch": [
+      "Network usage and paid storage",
+      "Confirmation that inflation fell to 5% on 25 Dec"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CoinMarketCap AIOZ latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/aioz-network/latest-updates/"
+    },
+    {
+      "title": "Crypto market 26 Dec 2026: bitcoin at $49,300",
+      "url": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+    },
+    {
+      "title": "CoinMarketCap bitcoin latest updates: ETF outflows, BTC ~$46.9k (19 Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/bitcoin/latest-updates/"
+    },
+    {
+      "title": "CoinMarketCap latest updates (Dec 2026)",
+      "url": "https://coinmarketcap.com/cmc-ai/aioz-network/latest-updates"
+    },
+    {
+      "title": "Bitcoin climbs back above $51,000 (9 Dec 2026)",
+      "url": "https://cryptobriefing.com/bitcoin-climbs-back-above-51000/"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-27",
+      "text": "No material change to the thesis. Bybit scheduled the delisting of its AIOZ perpetual futures (19 Dec; not the token itself), which reduces liquidity. New AI model hosting version launched 15 Dec. The cut in yearly inflation from 6% to 5% was due 25 Dec; not confirmed yet. Price ~$0.060. Crypto backdrop: bitcoin rose ~5% over the week to ~$49,300 after briefly touching $50,000; US bitcoin ETFs were about flat (+$7.6M) in the week to 24 Dec, and the fear-and-greed index is 15 (still extreme fear)."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "No material change to the thesis. No project news found. Crypto backdrop: bitcoin fell to ~$43.4k on 16 Dec, then recovered to ~$46-47k by 19 Dec; US bitcoin ETFs saw ~$1.15B of outflows over six sessions to 17 Dec, and the fear-and-greed index hit 5-6 (extreme fear)."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No material change to the thesis. Only news: desktop app v4.3.0 rebuilt for speed (8 Dec). Price ~$0.058, down ~28% in 30 days. Crypto backdrop: bitcoin recovered from ~$41k (5-6 Dec) to ~$47-51k after the Fed meeting, with US bitcoin ETFs back to net inflows."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "First Claude thesis (no DCF)."
+    }
+  ]
+}

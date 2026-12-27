@@ -1,7 +1,7 @@
 {
   "symbol": "VST",
-  "asOf": "2026-11-22",
-  "summary": "Largest US competitive power producer (gas + nuclear) with retail arm; benefits from data-centre power demand and nuclear PPAs; strong buybacks.",
+  "asOf": "2026-12-27",
+  "summary": "Largest US competitive power producer (gas + nuclear) with retail arm; benefits from data-centre power demand and nuclear PPAs; strong buybacks. Dec 2026: 20-year Amazon contract for the Beaver Valley nuclear plant (1,872 MW).",
   "base": {
     "growthHigh": 0.07,
     "targetMargin": 0.24,
@@ -28,6 +28,7 @@
   "thesis": {
     "text": "Vistra owns a large gas and nuclear fleet in Texas and the US East with a retail business that stabilises margins. Data-centre demand and nuclear contracts are re-rating power assets; buybacks shrink the share count.",
     "bull": [
+      "Amazon: 20-year contract for 1,872 MW at Beaver Valley from Jan 2027 (Dec 2026)",
       "Nuclear PPAs with hyperscalers at premium prices",
       "Rising power demand in ERCOT/PJM lifts gas plant margins",
       "Aggressive buybacks"
@@ -38,13 +39,55 @@
       "Gas plant emissions and weather events"
     ],
     "watch": [
+      "February results: does 2027-28 guidance rise for the Amazon deal?",
+      "Any disclosed price for the Beaver Valley contract",
       "New data-centre contract announcements",
-      "Hedged margin guidance for 2027-2028",
-      "PJM capacity auction results"
+      "PJM price-cap policy after 2030"
     ]
   },
-  "sources": [],
+  "sources": [
+    {
+      "title": "Vistra 8-K: 1,872 MW nuclear agreement with Amazon (21 Dec 2026)",
+      "url": "https://www.stocktitan.net/sec-filings/VST/8-k-vistra-corp-reports-material-event-56c94e48d8e1.html"
+    },
+    {
+      "title": "Vistra 8-K: clears 12,529 MW in PJM 2029/30 auction (22 Dec 2026)",
+      "url": "https://www.stocktitan.net/sec-filings/VST/8-k-vistra-corp-reports-material-event-fc408d1ebb70.html"
+    },
+    {
+      "title": "Santa rally: S&P 500 best seven-day run since April 2025; 10-year 5.03% (24 Dec 2026)",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64436387/stock-market-today-sp500-best-seven-day-run-since-april-2025-bitcoin-santa-rally"
+    },
+    {
+      "title": "Vistra is down 23% in 2026; Texas just cut 11 GW from its data-center line (15 Dec 2026)",
+      "url": "https://www.tikr.com/blog/vistra-is-down-23-in-2026-texas-just-cut-11-gw-from-its-data-center-line"
+    },
+    {
+      "title": "Fed's Hammack expects a few more hikes in 2027; 10-year 4.97% (17 Dec 2026)",
+      "url": "https://pro.thestreet.com/stock-market-today/hammack-expects-a-few-more-hikes-in-2027-as-the-hawkish-tally-grows"
+    }
+  ],
   "changes": [
+    {
+      "date": "2026-12-27",
+      "text": "No change to inputs, but the biggest positive in weeks. (1) 20-year contract to sell Amazon all 1,872 MW of the Beaver Valley nuclear plant, starting Jan 2027 and full by Jan 2029, plus a study of 960 MW of new small reactors there. The price was not disclosed and 2027 guidance ($7.7-8.5B adjusted EBITDA) was not raised, so the 7% growth input stays until the February update. (2) The PJM 2029/30 capacity auction cleared at the $337.83/MW-day cap; Vistra cleared 12,529 MW. Shares +6.5% to $148.90 on 21 Dec; BofA raised its target to $215. Market backdrop: the S&P 500 rose ~7.8% in seven sessions to ~7,430 (24 Dec), but November core PCE inflation rose to 3.4% (highest since 2023), the US 10-year yield is back above 5% (5.03%), and markets expect more Fed hikes in 2027. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "No change to inputs. Texas grid operator ERCOT dropped 18 proposed large-load projects (~11.2 GW, mostly data centres) from its first large-load study on 10 Dec; ~180 GW still qualifies, so this trims, not breaks, the Texas data-centre story. Stock $127.60 on 14 Dec, down ~23% this year. 2027 adjusted EBITDA guide $7.7-8.5B unchanged. Market backdrop: stocks fell early in the week (Dow -1.6% on 15 Dec), then had their best day in three weeks on 17 Dec as AI and chip stocks rallied (S&P ~+3%, Nasdaq ~+3.7%). Most Fed speakers now lean towards more hikes in 2027; the US 10-year yield is ~4.97%. Inputs unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "No change to inputs. New (2 Dec): a joint venture with Diamondback Energy and Helix Digital to power an AI data-centre campus at Bryant Ranch near Midland, Texas: Vistra builds and runs 486 MW under a 15-year contract, ~$2.3B total investment, operating from Q4 2027. Supports the data-centre demand thesis but is small versus Vistra's ~41 GW fleet. VST and CEG both rose ~11% in the week to 3 Dec."
+    },
+    {
+      "date": "2026-12-06",
+      "text": "No material change. BMO lowered its price target (4 Dec) and the market is debating a slowdown in Texas data-centre demand; no change in Vistra's guidance. Inputs unchanged."
+    },
+    {
+      "date": "2026-11-29",
+      "text": "No material change. Q3 2026 results (6 Nov) already reflected; inputs unchanged."
+    },
     {
       "date": "2026-11-22",
       "text": "First Claude base case and thesis."
